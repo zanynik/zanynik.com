@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Archive — zanynik.com</title>
+<meta name="description" content="264 transcribed voice memos (2023–2026) on AI, startups, spirit, and the economy.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌀</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grain"></div>
+
+<nav class="nav">
+  <a class="nav-logo" href="index.html">nikhil<span class="dot">.</span></a>
+  <div class="nav-links">
+    <a href="index.html#writing">Writing</a>
+    <a href="archive.html" class="active">Archive</a>
+    <a href="now.html">Now</a>
+    <a href="about.html">About</a>
+  </div>
+  <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
+</nav>
+
+<div class="archive-head section-head" style="padding-left:24px;padding-right:24px;">
+  <h2>The Archive</h2>
+  <p>Every voice memo I've kept since April 2023 — thoughts recorded on walks, commutes, and
+     late nights. Click any card to read the full transcript.</p>
+</div>
+
+<div class="archive-bar">
+  <input class="search-input" id="searchInput" type="search" placeholder="Search 264 memos… (try 'meditation', 'AI', 'economy')">
+  <div class="year-filter">
+    <button class="year-chip active" data-year="all">All</button>
+    <button class="year-chip" data-year="2023">2023</button>
+    <button class="year-chip" data-year="2024">2024</button>
+    <button class="year-chip" data-year="2025">2025</button>
+    <button class="year-chip" data-year="2026">2026</button>
+  </div>
+</div>
+
+<div class="memo-list" id="memoList"></div>
+<div id="resultCount" style="text-align:center;color:var(--ink-faint);font-size:.85rem;padding-bottom:8px;"></div>
+<button class="load-more" id="loadMore" style="display:none;">Load more</button>
+
+<div class="modal-backdrop" id="modalBackdrop">
+  <div class="modal">
+    <button class="modal-close" id="modalClose">✕</button>
+    <h3 id="modalTitle"></h3>
+    <div class="modal-date" id="modalDate"></div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div>© 2026 Nikhil · zanynik.com</div>
+  <div class="footer-links">
+    <a href="https://github.com/zanynik">GitHub</a>
+    <a href="now.html">Now page</a>
+    <a href="about.html">About</a>
+  </div>
+</footer>
+
+<script src="data/transcripts.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+Frauenmantelanger 37
+2025-07-18 14:29
+
+So, what I'm thinking about right now is an application that takes in your recordings and notes and presents you weakly email and the email has an article maybe about the interesting things that you have recorded because usually we record and write interesting things and the struggle is to organize it and stitch all of this together in a nice way. So, initially it can be your own notes and recordings that come back to you as emails but it can also be from other people that's what I want to integrate somehow so, is subscription a good way for it? No, I think I don't know what's a good way for this idea The idea is roughly that I want to publish people's content but also distribute it in their own like-minded communities let's basically go creating content for us, idea

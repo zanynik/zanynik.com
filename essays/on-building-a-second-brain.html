@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>On Building a Second Brain — zanynik.com</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌀</text></svg>">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="grain"></div>
+
+<nav class="nav">
+  <a class="nav-logo" href="../index.html">nikhil<span class="dot">.</span></a>
+  <div class="nav-links">
+    <a href="../index.html#writing">Writing</a>
+    <a href="../archive.html">Archive</a>
+    <a href="../now.html">Now</a>
+    <a href="../about.html">About</a>
+  </div>
+  <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
+</nav>
+
+<article class="prose">
+  <a class="back-link" href="../index.html#writing">← All essays</a>
+  <div class="prose-tag">AI · Building</div>
+  <h1>On Building a Second Brain</h1>
+  <div class="prose-meta">February 2026 · from voice memos Jan–Feb 2026</div>
+
+  <p>Everything I make starts the same way: I'm walking somewhere, an idea arrives, and I
+  press record. The pipeline I'm building — slowclaw.social — exists because I got tired of
+  those recordings dying in a folder. The question that focused it:</p>
+
+  <blockquote>"What am I building? A content-creation <i>plus</i> content-consumption app.
+  A personal assistant is not a second brain — maybe I'm building a second brain kind of thing."</blockquote>
+
+  <h2>The insight, honestly held</h2>
+  <p>In January 2026 I watched an app I'd sketched months earlier — an assistant that improves
+  itself through its own interface — get built by someone else and celebrated everywhere. I
+  felt a flicker of disappointment, then something better: confirmation. The trend was real.
+  I'd caught it independently. And my addition still stood: <b>a laid-back assistant, one
+  that isn't in a hurry.</b></p>
+
+  <blockquote>"There are amazing builders out there. I put out ideas, and they can build to
+  completion if it catches their interest. Somehow the universe listens."</blockquote>
+
+  <h2>The layer-cake</h2>
+  <p>The architecture, as it lives in my head and in the code:</p>
+  <ul>
+    <li><b>Layer 1 — Capture.</b> Voice memos and text notes, with on-device transcription.
+    Distraction-free: while writing, everything else hides away.</li>
+    <li><b>Layer 2 — Memory.</b> Vectorized notes compared against what I've already stored,
+    so the raw layer feeds a cleaned layer I call the NAND layer — new ideas in, duplicates out.</li>
+    <li><b>Layer 3 — Expression.</b> Feed the raw material to agents: NotebookLM-style
+    podcasts to share with friends, tweets that grow into articles, articles that grow into
+    chapters of a book that doesn't need publishing soon.</li>
+  </ul>
+
+  <h2>Give everything to the machine</h2>
+  <p>The workflow I'm designing is total: whatever I do, give it to the AI. It drafts, it
+  generates options, it judges its own output — "use an LLM as a judge to weed out bad ideas."
+  What comes back to me is minimal: questions, suggestions, the places where my actual
+  expertise is needed. Full trust in, minimal friction out.</p>
+
+  <p>Start with automating what you already do. Then the simple products. Then the apps.
+  That's the whole plan.</p>
+
+  <hr>
+  <p style="font-size:.95rem;color:var(--ink-soft)">Sources: memos <i>Cosimastraße</i> (Oct 2025 – May 2026),
+  <i>Big AI Root Node Project</i>, <i>Future of AI Vibe Coding</i>, <i>091302 Journal entry</i>.
+  Full transcripts in <a href="../archive.html">the archive</a>.</p>
+</article>
+
+<footer class="footer">
+  <div>© 2026 Nikhil · zanynik.com</div>
+  <div class="footer-links">
+    <a href="https://github.com/zanynik">GitHub</a>
+    <a href="../now.html">Now page</a>
+    <a href="../about.html">About</a>
+  </div>
+</footer>
+
+<script src="../main.js"></script>
+</body>
+</html>
