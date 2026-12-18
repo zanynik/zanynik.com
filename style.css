@@ -240,3 +240,5 @@ main { max-width: 1060px; margin: 0 auto; padding: 0 24px 80px; }
   .hero { padding: 60px 18px 50px; }
   .modal { padding: 30px 24px; }
 }
+
+.prose a { color: var(--accent); text-underline-offset: 3px; }
