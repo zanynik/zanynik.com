@@ -1,0 +1,567 @@
+[
+ {
+  "id": "agentos",
+  "title": "agentOS",
+  "kind": "AI & knowledge",
+  "status": "exploring",
+  "parent": null,
+  "summary": "Build software bigger than a model can hold in its head: the project is a graph of small steps, an AI agent builds one step at a time, and only code that actually runs is kept. A step that is too big for the model means the graph needs splitting, not a better prompt. Command-line tool (agentos plan / build / run).",
+  "links": [
+   {
+    "label": "Repo",
+    "url": "https://github.com/zanynik/AgentOS"
+   }
+  ],
+  "created": 1794744000000,
+  "updated": 1797606000000
+ },
+ {
+  "id": "atlas",
+  "title": "This atlas (the map itself)",
+  "kind": "Meta",
+  "status": "building",
+  "parent": null,
+  "summary": "The tool I use to see all my ideas. How it looks and works is itself a project: I journal what I want changed, and it evolves.",
+  "links": [
+   {
+    "label": "Source",
+    "url": "https://github.com/zanynik/book/tree/main/atlas"
+   }
+  ],
+  "created": 1797595200000,
+  "updated": 1797606000000
+ },
+ {
+  "id": "blueprint",
+  "title": "Blueprint for a Beautiful World (book)",
+  "kind": "Book",
+  "status": "shipped",
+  "parent": "moneyless-world",
+  "summary": "A booklet laying out a step-by-step plan for systemic change: a new zero-profit business model, expansion via crowdfunding and volunteers, then the rise of a new system.",
+  "links": null,
+  "created": 1592222400000,
+  "updated": 1594814400000
+ },
+ {
+  "id": "city-video",
+  "title": "City video script",
+  "kind": "Film & stories",
+  "status": "parked",
+  "parent": null,
+  "summary": "A video essay on greed in modern cities and the drained villages, built on a Tagore-style critique of civilisation.",
+  "links": null,
+  "created": 1529064000000,
+  "updated": 1529064000000
+ },
+ {
+  "id": "cleanup",
+  "title": "Cleanup bounty app (India)",
+  "kind": "Apps",
+  "status": "spark",
+  "parent": null,
+  "summary": "Tag a dirty spot, pledge money by UPI as a bounty, others add to it; a cleaner cleans, posts an after photo, and AI image comparison releases the money.",
+  "links": null,
+  "created": 1794744000000,
+  "updated": 1794744000000
+ },
+ {
+  "id": "collabai",
+  "title": "Crowdsourcing ideas for the world economy",
+  "kind": "Platform",
+  "status": "parked",
+  "parent": "moneyless-world",
+  "summary": "A site where people chat with an AI about economic ideas; ideas that are new (checked by web search) or a new practical combination get added to a shared, living whitepaper, kept on GitHub.",
+  "links": [
+   {
+    "label": "Repo",
+    "url": "https://github.com/zanynik/collabai"
+   }
+  ],
+  "created": 1758801600000,
+  "updated": 1758801600000
+ },
+ {
+  "id": "dabba",
+  "title": "DabbaDolls / DabbaPlz (home-cooked tiffins)",
+  "kind": "Apps",
+  "status": "parked",
+  "parent": null,
+  "summary": "Home cooks deliver tiffins through dabbawalas; first dabbas donated to \"Share my Dabba\".",
+  "links": null,
+  "created": 1765800000000,
+  "updated": 1765800000000
+ },
+ {
+  "id": "ddl",
+  "title": "AI day-dreaming loop",
+  "kind": "AI & knowledge",
+  "status": "spark",
+  "parent": null,
+  "summary": "A background process that keeps pairing concepts from memory; a generator looks for non-obvious links and a critic filters them, giving AI a \"default mode\" for spontaneous insight.",
+  "links": null,
+  "created": 1765800000000,
+  "updated": 1765800000000
+ },
+ {
+  "id": "dental",
+  "title": "Preventive dental care startup",
+  "kind": "Apps",
+  "status": "parked",
+  "parent": null,
+  "summary": "People only visit the dentist when in pain; make prevention less daunting and less embarrassing.",
+  "links": null,
+  "created": 1518696000000,
+  "updated": 1518696000000
+ },
+ {
+  "id": "dubroo",
+  "title": "Dubroo: crowdsourced dubbing of learning videos",
+  "kind": "Apps",
+  "status": "parked",
+  "parent": null,
+  "summary": "Like Wikipedia for audio: volunteers dub free educational YouTube videos into local languages so anyone can learn in their own language.",
+  "links": null,
+  "created": 1513339200000,
+  "updated": 1579089600000
+ },
+ {
+  "id": "essays",
+  "title": "Essays on a zero-profit, moneyless economy",
+  "kind": "Writing",
+  "status": "exploring",
+  "parent": "moneyless-world",
+  "summary": "A long-running thread of writing on why profit is the problem beneath other problems, and how economic change can start from the grocery store and from inner practice (Vipassana).",
+  "links": null,
+  "created": 1523793600000,
+  "updated": 1771156800000
+ },
+ {
+  "id": "fightclub",
+  "title": "Fight Club, reread",
+  "kind": "Film & stories",
+  "status": "parked",
+  "parent": null,
+  "summary": "Reading Fight Club as spirit vs. body and mind, linked to Vivekananda: the spirit keeps pushing you past what you think is possible.",
+  "links": null,
+  "created": 1602763200000,
+  "updated": 1602763200000
+ },
+ {
+  "id": "hyperlocal",
+  "title": "Hyperlocal neighbourhood app for India",
+  "kind": "Apps",
+  "status": "exploring",
+  "parent": null,
+  "summary": "A nebenan.de-style neighbourhood app for India on Nostr geohashes with a self-hosted relay, plus address verification through signed attestations.",
+  "links": null,
+  "created": 1786795200000,
+  "updated": 1786795200000
+ },
+ {
+  "id": "impossible",
+  "title": "The Impossible List",
+  "kind": "Life",
+  "status": "exploring",
+  "parent": null,
+  "summary": "Long-running life goals list: social entrepreneurship, runs, cycling, treks, long walks, and more, with dates as each is done.",
+  "links": null,
+  "created": 1765800000000,
+  "updated": 1765800000000
+ },
+ {
+  "id": "lebtop",
+  "title": "Lebtop: learn English by talking on phone",
+  "kind": "Apps",
+  "status": "parked",
+  "parent": null,
+  "summary": "Give a missed call, get called back and connected with another learner to discuss a daily newspaper article in English.",
+  "links": null,
+  "created": 1765800000000,
+  "updated": 1765800000000
+ },
+ {
+  "id": "ltc-film",
+  "title": "Andaman LTC short film",
+  "kind": "Film & stories",
+  "status": "parked",
+  "parent": null,
+  "summary": "Comedy short: colleagues fake a trip to Andaman to cheat the travel allowance; the mastermind dreams he is jailed in Kala Pani.",
+  "links": null,
+  "created": 1623758400000,
+  "updated": 1623758400000
+ },
+ {
+  "id": "man-earth",
+  "title": "\"The Man from Earth\" adaptation",
+  "kind": "Film & stories",
+  "status": "parked",
+  "parent": null,
+  "summary": "Screenplay adaptation in three acts: friends gather as John prepares to move; a debate about a possible future and the responsibility to make it happen.",
+  "links": null,
+  "created": 1700049600000,
+  "updated": 1700049600000
+ },
+ {
+  "id": "meditation-book",
+  "title": "Meditation for a New Economic System (book)",
+  "kind": "Book",
+  "status": "parked",
+  "parent": "moneyless-world",
+  "summary": "Book idea: putting theory into practice through direct experience; \"experiential knowledge is real knowledge\".",
+  "links": null,
+  "created": 1597492800000,
+  "updated": 1597492800000
+ },
+ {
+  "id": "moneyless",
+  "title": "The Moneyless World: film",
+  "kind": "Film",
+  "status": "exploring",
+  "parent": "moneyless-world",
+  "summary": "A film showing a completely different economy so viewers question why money has to exist. Built from scenes already in mind, then characters worked out backwards.",
+  "links": null,
+  "created": 1602763200000,
+  "updated": 1797596600000
+ },
+ {
+  "id": "moneyless-world",
+  "title": "The Moneyless World",
+  "kind": "Big project",
+  "status": "building",
+  "parent": null,
+  "summary": "The big project: show and build a world where money doesn't have to exist. Raw ideas are journaled (in slowclaw) and turned into shareable artifacts: a book, a film and short clips, a movie script, a game, an e-commerce shop, podcasts, essays, and real-world steps like the zero-profit grocery store.",
+  "links": null,
+  "created": 1523793600000,
+  "updated": 1797596600000
+ },
+ {
+  "id": "mw-clips",
+  "title": "Short clips and videos",
+  "kind": "Video",
+  "status": "spark",
+  "parent": "moneyless-world",
+  "summary": "Short videos that carry moneyless-world ideas to people, made from journal entries and book chapters.",
+  "links": null,
+  "created": 1797596600000,
+  "updated": 1797596600000
+ },
+ {
+  "id": "mw-game",
+  "title": "A game set in the moneyless world",
+  "kind": "Game",
+  "status": "spark",
+  "parent": "moneyless-world",
+  "summary": "Build a game around the concept, so people can play in an economy without money and feel how it works.",
+  "links": null,
+  "created": 1797596600000,
+  "updated": 1797596600000
+ },
+ {
+  "id": "mw-podcast",
+  "title": "Podcasts",
+  "kind": "Podcast",
+  "status": "spark",
+  "parent": "moneyless-world",
+  "summary": "Podcast episodes about the moneyless world and the ideas behind it.",
+  "links": null,
+  "created": 1797596600000,
+  "updated": 1797596600000
+ },
+ {
+  "id": "mw-script",
+  "title": "Movie script",
+  "kind": "Script",
+  "status": "exploring",
+  "parent": "moneyless-world",
+  "summary": "The screenplay for the Moneyless World film, as its own artifact. First idea (2020): friends talking through a plan to eliminate money, in a \"12 Angry Men\" format. Now growing from scenes already in mind.",
+  "links": null,
+  "created": 1602763200000,
+  "updated": 1797596600000
+ },
+ {
+  "id": "mw-shop",
+  "title": "E-commerce shop (ONDC)",
+  "kind": "Shop",
+  "status": "building",
+  "parent": "moneyless-world",
+  "summary": "The Zero Profit foundation website and its ONDC shop. Built: website, sign-in, order history, support tickets, and a secure base for orders, payments and refunds. Still pre-production: no live ordering or payments yet, and outbound ONDC actions are switched off.",
+  "links": [
+   {
+    "label": "Repo",
+    "url": "https://github.com/zanynik/ONDC"
+   },
+   {
+    "label": "Preview",
+    "url": "https://zeroprofit-preproduction.zanynik.workers.dev"
+   }
+  ],
+  "created": 1789473600000,
+  "updated": 1797606000000
+ },
+ {
+  "id": "nanochat",
+  "title": "Learning LLM internals (nanochat)",
+  "kind": "AI & knowledge",
+  "status": "shipped",
+  "parent": null,
+  "summary": "Studied Karpathy's nanochat as a one-file course on how chat models are built.",
+  "links": null,
+  "created": 1760529600000,
+  "updated": 1760529600000
+ },
+ {
+  "id": "network-school",
+  "title": "Network School: go or not?",
+  "kind": "Life",
+  "status": "exploring",
+  "parent": null,
+  "summary": "Accepted. Undecided whether to go; maybe June 2027, perhaps as a three-week family trip, perhaps to build the grocery project there.",
+  "links": null,
+  "created": 1797336000000,
+  "updated": 1797336000000
+ },
+ {
+  "id": "open-social",
+  "title": "Social app on open protocols (Nostr / AT Protocol)",
+  "kind": "Apps",
+  "status": "exploring",
+  "parent": null,
+  "summary": "A social app that curates and normalises open data streams into Instagram-style media, text feeds and news cards, instead of storing data itself.",
+  "links": null,
+  "created": 1784116800000,
+  "updated": 1784116800000
+ },
+ {
+  "id": "peepsgpt",
+  "title": "peepsGPT: meet people who share your interests",
+  "kind": "Apps",
+  "status": "parked",
+  "parent": null,
+  "summary": "People are matched by what they care about (AI embeddings of their interests) and where they live; they can message each other, and a weekly email suggests the best matches.",
+  "links": [
+   {
+    "label": "Repo",
+    "url": "https://github.com/zanynik/peepsGPT"
+   }
+  ],
+  "created": 1749211200000,
+  "updated": 1749211200000
+ },
+ {
+  "id": "pomodoro",
+  "title": "Pomodoro Inverse app",
+  "kind": "Apps",
+  "status": "shipped",
+  "parent": null,
+  "summary": "A free productivity app released under Dubroo Technologies.",
+  "links": null,
+  "created": 1594814400000,
+  "updated": 1594814400000
+ },
+ {
+  "id": "price-gap",
+  "title": "Hyderabad mandi-vs-retail price-gap tracker",
+  "kind": "Real-world step",
+  "status": "building",
+  "parent": "moneyless-world",
+  "summary": "A public page, updated daily, comparing what Hyderabad households pay for staples with what the same goods sell for at nearby mandis (wholesale markets). Shows the share of the retail price that never reaches the mandi. Mandi prices come in automatically; retail prices are logged by hand from shop visits.",
+  "links": [
+   {
+    "label": "Repo",
+    "url": "https://github.com/zanynik/hyd-price-gap"
+   },
+   {
+    "label": "Tracker",
+    "url": "https://zanynik.github.io/hyd-price-gap/"
+   }
+  ],
+  "created": 1794744000000,
+  "updated": 1797606000000
+ },
+ {
+  "id": "profit-dilemma",
+  "title": "The Profit Dilemma (documentary)",
+  "kind": "Film",
+  "status": "parked",
+  "parent": "moneyless-world",
+  "summary": "Documentary concept: the economic system that sustains us also kills, robs, monetises, divides and controls us. Profit as the problem beneath all others.",
+  "links": null,
+  "created": 1705320000000,
+  "updated": 1705320000000
+ },
+ {
+  "id": "race-travel",
+  "title": "Amazing Race-style travel startup",
+  "kind": "Apps",
+  "status": "parked",
+  "parent": null,
+  "summary": "Travel adventures as races with tasks: no GPS, local food, camper-van deadlines, sharing the experience.",
+  "links": null,
+  "created": 1521115200000,
+  "updated": 1521115200000
+ },
+ {
+  "id": "relatika",
+  "title": "Relatika: AI dating with an \"Aunty\" guide",
+  "kind": "Apps",
+  "status": "parked",
+  "parent": null,
+  "summary": "Personality first, photos later: a dating platform for intentional connections, guided by a friendly \"Aunty\" character.",
+  "links": null,
+  "created": 1728993600000,
+  "updated": 1728993600000
+ },
+ {
+  "id": "screenplays",
+  "title": "Short screenplays (system vs. honest individual)",
+  "kind": "Film & stories",
+  "status": "parked",
+  "parent": null,
+  "summary": "Short pieces asking why we try to fix a bad system by putting good people in power, instead of asking why the system is bad (sparked by \"12th Fail\").",
+  "links": null,
+  "created": 1705320000000,
+  "updated": 1705320000000
+ },
+ {
+  "id": "second-brain",
+  "title": "Second brain: voice notes to personal wiki",
+  "kind": "AI & knowledge",
+  "status": "exploring",
+  "parent": null,
+  "summary": "Voice notes are transcribed, split by topic and woven into essays and a personal wiki with cross-links. Layers: untouched notes, a meaning graph, a refined overlay.",
+  "links": null,
+  "created": 1752580800000,
+  "updated": 1778846400000
+ },
+ {
+  "id": "serves",
+  "title": "\"Serves\" instead of money",
+  "kind": "Idea",
+  "status": "parked",
+  "parent": "moneyless-world",
+  "summary": "Replace prices with \"serves\": the suggested quantity of a good or service per person (e.g. 5 apples, 2 litres of milk), inspired by Hayek's price-signal ideas.",
+  "links": null,
+  "created": 1542283200000,
+  "updated": 1797336000000
+ },
+ {
+  "id": "slowclaw",
+  "title": "slowclaw.social (journaling app)",
+  "kind": "Apps",
+  "status": "building",
+  "parent": null,
+  "summary": "The journaling super app. Tap, talk: the iPhone transcribes on the device, cleans up the text and files it into spaces (Work, Health, Ideas…) with the to-dos, ideas and questions inside it. Passages worth keeping grow into a living book, and Discover brings news, videos and essays on the themes you write about. Text syncs to slowclaw.social; audio never leaves the phone. Needs iOS 26 for the on-device AI. Next: journals feed the idea map.",
+  "links": [
+   {
+    "label": "Repo",
+    "url": "https://github.com/zanynik/slowclaw.social"
+   },
+   {
+    "label": "Website",
+    "url": "https://slowclaw.social"
+   }
+  ],
+  "created": 1786795200000,
+  "updated": 1797606000000
+ },
+ {
+  "id": "stakes",
+  "title": "Commitment stakes app",
+  "kind": "Apps",
+  "status": "building",
+  "parent": null,
+  "summary": "Users stake money on their goals. Android launch first, maybe iOS. Being coded with Claude.",
+  "links": null,
+  "created": 1794744000000,
+  "updated": 1794744000000
+ },
+ {
+  "id": "translator",
+  "title": "German live translator",
+  "kind": "Apps",
+  "status": "parked",
+  "parent": null,
+  "summary": "Listens to spoken German, writes it down with a local Whisper model, and shows a word-by-word English translation from a local dictionary. Runs fully offline.",
+  "links": [
+   {
+    "label": "Repo",
+    "url": "https://github.com/zanynik/german_live_translator"
+   }
+  ],
+  "created": 1764072000000,
+  "updated": 1764072000000
+ },
+ {
+  "id": "website",
+  "title": "zanynik.com (personal website)",
+  "kind": "Writing & sites",
+  "status": "building",
+  "parent": null,
+  "summary": "Personal website built entirely from raw notes and voice-memo transcripts: six essays, a searchable archive of 264 memos, a Now page and About.",
+  "links": [
+   {
+    "label": "Repo",
+    "url": "https://github.com/zanynik/zanynik.com"
+   },
+   {
+    "label": "Website",
+    "url": "https://zanynik.com"
+   }
+  ],
+  "created": 1787227200000,
+  "updated": 1797606000000
+ },
+ {
+  "id": "zp-book",
+  "title": "Zero Profit (book in progress)",
+  "kind": "Book",
+  "status": "building",
+  "parent": "moneyless-world",
+  "summary": "From a grocery store to a village without money, and what humans might become there. Story and essay chapters alternate, with animated diagrams. Website: zanynik.github.io/book",
+  "links": [
+   {
+    "label": "Repo",
+    "url": "https://github.com/zanynik/book"
+   },
+   {
+    "label": "Website",
+    "url": "https://zanynik.github.io/book/"
+   }
+  ],
+  "created": 1797249600000,
+  "updated": 1797606000000
+ },
+ {
+  "id": "zp-india",
+  "title": "Zero Margin Food Systems Foundation (India)",
+  "kind": "Real-world step",
+  "status": "parked",
+  "parent": "moneyless-world",
+  "summary": "A Section 8 (non-profit) company in Telangana for the India track of the zero-profit food idea. Has a website and GST registration.",
+  "links": null,
+  "created": 1781524800000,
+  "updated": 1794744000000
+ },
+ {
+  "id": "zp-paper",
+  "title": "Academic paper on the zero-profit model",
+  "kind": "Paper",
+  "status": "spark",
+  "parent": "moneyless-world",
+  "summary": "Publish a paper, or get academics to study it: surplus to owners is capitalism, to workers a co-op, to customers the zero-profit model that grows only through gifts.",
+  "links": null,
+  "created": 1794744000000,
+  "updated": 1794744000000
+ },
+ {
+  "id": "zp-store",
+  "title": "Zero-profit grocery store (Munich)",
+  "kind": "Real-world step",
+  "status": "building",
+  "parent": "moneyless-world",
+  "summary": "A grocery store open to everyone where surplus is refunded to the customers it came from (by receipt). Donations only fund new stores, never the other way round. Now framed as a community pooling money to build its own amenities, starting with groceries, eventually up to the farm.",
+  "links": null,
+  "created": 1629028800000,
+  "updated": 1797336000000
+ }
+]

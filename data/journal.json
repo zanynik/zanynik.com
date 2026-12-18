@@ -1,0 +1,806 @@
+[
+ {
+  "id": "imp038",
+  "text": "Wrote the one-page summary and documentation.",
+  "at": 1513339238000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "dubroo",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "imp018",
+  "text": "Wrote \"Case for Moneyless\" and the \"Earth-Shastra\" booklet outline.",
+  "at": 1523793618000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "essays",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "imp019",
+  "text": "Wrote \"Buddha & the Business\" and a playful \"Buddha Business Interview\".",
+  "at": 1523793619000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "essays",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "imp039",
+  "text": "Specified two Android apps: one for dubbing, one for viewing.",
+  "at": 1534334439000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "dubroo",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "imp040",
+  "text": "Applied with proposals to the World Bank and Echoing Green.",
+  "at": 1539604840000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "dubroo",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "imp024",
+  "text": "Wrote a paper on an alternative economic system that uses \"serves\" instead of money.",
+  "at": 1542283224000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "serves",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "imp041",
+  "text": "Status: volunteers can dub with ~70% confidence of no issues; viewers ~90%. Need more dubs and languages, so more hiring or volunteer groups.",
+  "at": 1542283241000,
+  "type": "learning",
+  "links": [
+   {
+    "id": "dubroo",
+    "type": "learning"
+   }
+  ]
+ },
+ {
+  "id": "imp042",
+  "text": "Plan to revive it: migrate server, local setup for everyone, speech, relaunch.",
+  "at": 1579089642000,
+  "type": "note",
+  "links": [
+   {
+    "id": "dubroo",
+    "type": "note"
+   }
+  ]
+ },
+ {
+  "id": "imp020",
+  "text": "Wrote \"Serfdom to Freedom\".",
+  "at": 1586952020000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "essays",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "imp017",
+  "text": "Finished the booklet and a Kindle version, plus an FAQ document answering objections (e.g. how zero-profit differs from loss-leading).",
+  "at": 1592222417000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "blueprint",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "imp021",
+  "text": "Wrote \"Transforming Capitalism at its Cellular Level\" (Amazon's thin margins as a starting point).",
+  "at": 1592222421000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "essays",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "imp026",
+  "text": "Outlined the \"NEW BOOK\" idea.",
+  "at": 1597492826000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "meditation-book",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "imp027",
+  "text": "First movie script idea: friends discussing a plan to eliminate money, \"12 Angry Men\" format, inspired by Fight Club, Mr. Robot and Money Heist, based on the Blueprint booklet.",
+  "at": 1602763227000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "moneyless",
+    "type": "progress"
+   },
+   {
+    "id": "blueprint",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "imp002",
+  "text": "Wrote \"Zeroes: A Supermarket Undermining Capitalism\", an early version with a price-subsidies business model.",
+  "at": 1629028802000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "zp-store",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "imp003",
+  "text": "Drafted marketing content (\"Take real action! … we must address the elephant in the room: profits\").",
+  "at": 1636977603000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "zp-store",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "imp031",
+  "text": "Outlined the three-act structure.",
+  "at": 1700049631000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "man-earth",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "imp030",
+  "text": "Wrote the overview and purpose for the documentary.",
+  "at": 1705320030000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "profit-dilemma",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "imp032",
+  "text": "Wrote notes and short screenplay ideas.",
+  "at": 1705320032000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "screenplays",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "imp022",
+  "text": "Wrote \"The Zero-Profit Revolution\" and the \"Butterfly theory\" version: every big problem traces back to zero-profit grocery stores.",
+  "at": 1742040022000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "essays",
+    "type": "progress"
+   },
+   {
+    "id": "zp-store",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "r06",
+  "text": "Built sign-up, interest matching, location search, live messaging and a weekly match newsletter.",
+  "at": 1749211206000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "peepsgpt",
+    "type": "progress"
+   },
+   {
+    "id": "relatika",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "imp004",
+  "text": "Wrote the proposal \"The Zero-Profit Grocery: A Meditative Experiment in Economic Design\", linking food transactions to Vipassana ideas.",
+  "at": 1749988804000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "zp-store",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "imp044",
+  "text": "Built a pipeline: voice note, Whisper transcription, topic extraction, essay integration with wiki links.",
+  "at": 1755259244000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "second-brain",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "r05",
+  "text": "Built the chat site and the automatic GitHub updates of the shared ideas whitepaper. No verified ideas recorded in it yet.",
+  "at": 1758801605000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "collabai",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "imp045",
+  "text": "Designed a three-layer worldview system (raw notes, semantic graph, refined overlay) in Zettelkasten-style chunks.",
+  "at": 1760529645000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "second-brain",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "r07",
+  "text": "Working version: local transcription plus word-by-word translation, with a small web front end.",
+  "at": 1764072007000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "translator",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "imp043",
+  "text": "Built a working phone prototype (missed call, call back, connect). Original date unknown; this is when the doc last changed.",
+  "at": 1765800043000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "lebtop",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "imp047",
+  "text": "Wrote the essay proposing the day-dreaming loop.",
+  "at": 1765800047000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "ddl",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "imp023",
+  "text": "Wrote \"The Vipassana Grocery Store\": the economy as a body, with craving and aversion driving business.",
+  "at": 1771156823000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "essays",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "imp046",
+  "text": "Wrote a script that builds a first-pass personal wiki from raw notes and transcripts (theme pages and a concept glossary in Google Drive \"Second Brain\").",
+  "at": 1778846446000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "second-brain",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "imp010",
+  "text": "Registered the Section 8 company Zero Margin Food Systems Foundation; website zeroprofit.food with GST registration.",
+  "at": 1781524810000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "zp-india",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "imp034",
+  "text": "Wrote up how to build it: a normalisation layer on top of permissionless streams.",
+  "at": 1784116834000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "open-social",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "r01",
+  "text": "Latest work: plan, build, run and inspect commands, with a working example (a small data pipeline) that runs offline.",
+  "at": 1785240001000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "agentos",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "imp035",
+  "text": "Explored geohash tagging and the trust layer design.",
+  "at": 1786795235000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "hyperlocal",
+    "type": "progress"
+   },
+   {
+    "id": "open-social",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "r08",
+  "text": "Built the site from notes and voice memos: essays (a fearless economy, AI as a neutral party, ask why, meditation and the ego, a second brain, the playbook of feelings) and the memo archive.",
+  "at": 1787227208000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "website",
+    "type": "progress"
+   },
+   {
+    "id": "second-brain",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "d20260920",
+  "text": "Explored an ONDC buyer app as an e-commerce shop selling food from suppliers already on the network.",
+  "at": 1789473601000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "mw-shop",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "imp011",
+  "text": "Explored a pilot through an ONDC buyer app selling food from suppliers already on the network. Unsure if viable.",
+  "at": 1789473611000,
+  "type": "note",
+  "links": [
+   {
+    "id": "zp-india",
+    "type": "note"
+   }
+  ]
+ },
+ {
+  "id": "imp005",
+  "text": "Spoke to FoodHub München: they have no plans to try the zero-profit concept.",
+  "at": 1792065605000,
+  "type": "learning",
+  "links": [
+   {
+    "id": "zp-store",
+    "type": "learning"
+   }
+  ]
+ },
+ {
+  "id": "r04",
+  "text": "Website and account area work in a preview. Payments, refunds and settlement are foundations only, not working yet; outbound ONDC calls disabled.",
+  "at": 1793707204000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "mw-shop",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "r02",
+  "text": "Repo state: spaces with to-dos, ideas, questions and notes; a living book; Discover feed; on-device transcription and Apple Intelligence cleanup; TestFlight builds; website with sign-in.",
+  "at": 1794657602000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "slowclaw",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "imp006",
+  "text": "First legal plan was a GmbH/UG per store plus a Stiftung for donations. Replaced by a co-op (eG) with tiny optional shares paid from refunds, all stores under one co-op.",
+  "at": 1794744006000,
+  "type": "learning",
+  "links": [
+   {
+    "id": "zp-store",
+    "type": "learning"
+   }
+  ]
+ },
+ {
+  "id": "imp007",
+  "text": "Dropped the idea of rationing signs in the store for scarce products.",
+  "at": 1794744007000,
+  "type": "dead-end",
+  "links": [
+   {
+    "id": "zp-store",
+    "type": "dead-end"
+   }
+  ]
+ },
+ {
+  "id": "imp012",
+  "text": "Idea: buy existing businesses with own funds, revamp them with AI, and later bring them under the foundation.",
+  "at": 1794744012000,
+  "type": "note",
+  "links": [
+   {
+    "id": "zp-india",
+    "type": "note"
+   }
+  ]
+ },
+ {
+  "id": "imp013",
+  "text": "Realised running the store vision remotely from Munich is not practical; the company is sitting idle for now.",
+  "at": 1794744013000,
+  "type": "learning",
+  "links": [
+   {
+    "id": "zp-india",
+    "type": "learning"
+   }
+  ]
+ },
+ {
+  "id": "imp014",
+  "text": "Chose first steps: a public mandi-vs-retail price-gap tracker, and approaching NCCF Hyderabad about distributing Bharat-brand staples.",
+  "at": 1794744014000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "zp-india",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "imp015",
+  "text": "Considering hiring 2–3 junior tech people in India to explore indigenous AI models on IndiaAI subsidised compute, with a weekly call.",
+  "at": 1794744015000,
+  "type": "note",
+  "links": [
+   {
+    "id": "zp-india",
+    "type": "note"
+   }
+  ]
+ },
+ {
+  "id": "imp016",
+  "text": "Started a repo for the price-gap tracker as the foundation's first public project.",
+  "at": 1794744016000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "price-gap",
+    "type": "progress"
+   },
+   {
+    "id": "zp-india",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "imp033",
+  "text": "Using it daily for voice journaling with transcription and cleanup; journals sync online.",
+  "at": 1794744033000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "slowclaw",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "imp036",
+  "text": "Plan: launch an MVP, possibly Android-only, to test whether it works.",
+  "at": 1794744036000,
+  "type": "note",
+  "links": [
+   {
+    "id": "cleanup",
+    "type": "note"
+   }
+  ]
+ },
+ {
+  "id": "imp037",
+  "text": "Coding it in a GitHub repo; weighing whether to also do iOS.",
+  "at": 1794744037000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "stakes",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "d20261214",
+  "text": "Started writing the Zero Profit book with Claude: prologue and nine chapters (Arrival, The Price That Remembers, Serves, Welcome the Machines, How It Began, The First Store, Trust, No Edge, Only Food), a style guide and animations.",
+  "at": 1797249601000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "zp-book",
+    "type": "progress"
+   },
+   {
+    "id": "serves",
+    "type": "note"
+   }
+  ]
+ },
+ {
+  "id": "imp008",
+  "text": "Reframed the core idea: a community pools money to build its own amenities, starting with the grocery store, eventually up to the farm. No maintenance burden on donors, no required volunteering.",
+  "at": 1797336008000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "zp-store",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "imp025",
+  "text": "The \"serves\" idea returns as a supermarket scene in the Moneyless World film.",
+  "at": 1797336025000,
+  "type": "note",
+  "links": [
+   {
+    "id": "serves",
+    "type": "note"
+   },
+   {
+    "id": "moneyless",
+    "type": "note"
+   }
+  ]
+ },
+ {
+  "id": "imp028",
+  "text": "Scene ideas: a 9-to-5 worker crossing into the moneyless world; a supermarket where \"serves\" boards show amounts per person and parents explain limits by sharing.",
+  "at": 1797336028000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "moneyless",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "imp029",
+  "text": "There is a related book-like text in a Git repo on how to move from today's economy to one without money.",
+  "at": 1797336029000,
+  "type": "note",
+  "links": [
+   {
+    "id": "moneyless",
+    "type": "note"
+   }
+  ]
+ },
+ {
+  "id": "imp049",
+  "text": "Received the acceptance letter.",
+  "at": 1797336049000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "network-school",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "r03",
+  "text": "The tracker runs every day on GitHub: fetches mandi prices, rebuilds the page. Retail prices are added from shop visits.",
+  "at": 1797508803000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "price-gap",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "imp001",
+  "text": "Built the first version of the idea atlas: a star map of ideas fed by a journal, with Claude linking entries as progress, learnings or dead ends. Imported existing ideas from memory and Google Drive.",
+  "at": 1797595201000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "atlas",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "r09",
+  "text": "Updated the Now page with current projects: slowclaw, the Moneyless World and its book, the price tracker, the shop and the atlas.",
+  "at": 1797595209000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "website",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "d20261218b",
+  "text": "slowclaw's direction: the one app I journal into. Journals feed the whole idea and project map; ideas turn into articles or short videos to put out; and it brings in relevant news, ideas and topics that fill gaps in my ideas. A super app.",
+  "at": 1797595302000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "slowclaw",
+    "type": "progress"
+   },
+   {
+    "id": "atlas",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "d20261218c",
+  "text": "Saved the atlas source into the book repo (atlas/ folder) and added a small link to the atlas on the book website's contents page.",
+  "at": 1797595303000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "atlas",
+    "type": "progress"
+   },
+   {
+    "id": "zp-book",
+    "type": "note"
+   }
+  ]
+ },
+ {
+  "id": "d20261218d",
+  "text": "The Moneyless World is the big project. Its artifacts: the book, short clips and movies, the movie script, a game, the e-commerce shop (ONDC repo), podcasts, and ideas. Raw ideas get journaled in slowclaw, and these shareable artifacts are built from them. Everything is connected.",
+  "at": 1797596601000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "moneyless-world",
+    "type": "progress"
+   },
+   {
+    "id": "slowclaw",
+    "type": "note"
+   },
+   {
+    "id": "atlas",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "d20261218e",
+  "text": "The atlas now lets a big project hold its artifacts: they show together in one wide band on the map, and each idea can be set as part of a bigger project.",
+  "at": 1797596602000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "atlas",
+    "type": "progress"
+   }
+  ]
+ },
+ {
+  "id": "d20261218f",
+  "text": "Merged the book into the main branch of its repo, so the website is built only from main.",
+  "at": 1797596603000,
+  "type": "progress",
+  "links": [
+   {
+    "id": "zp-book",
+    "type": "progress"
+   }
+  ]
+ }
+]

@@ -1,39 +1,27 @@
 # zanynik.com
 
-Personal website for Nikhil — built entirely from his raw notes and voice memo
-transcripts (2023–2026).
+Nikhil's home on the internet: who I am, what I'm building, every idea I'm
+working on, and my writing.
 
-## Structure
+## Pages
 
-```
-index.html          Home — hero, essays, themes
-archive.html        Searchable archive of 264 voice memo transcripts
-now.html            /now page
-about.html          About
-essays/             Six curated essays distilled from the notes
-data/transcripts.js Archive index (title, date, excerpt, word count)
-transcripts/        Full plain-text transcripts by year/month
-style.css           Warm editorial theme, light/dark
-main.js             Theme toggle, stats, archive search & modal
-```
+- `index.html`: home: intro, what I'm building now, writing, about.
+- `ideas.html`: every public idea from my idea atlas, with where it stands and its path so far.
+- `essays/`: short essays.
+- `about.html`, `now.html`, `archive.html`: forward to the new pages.
 
-## Run locally
+## Editing
 
-It's a plain static site — just open `index.html` in a browser, or:
+Everything above is generated. Edit the sources and run `python3 build.py` (standard library only):
 
-```bash
-python3 -m http.server 8000
-# → http://localhost:8000
-```
+- `src/essays/*.html`: essay bodies; the first lines hold tag, title and meta.
+- `data/ideas.json`, `data/journal.json`: the public part of the idea atlas
+  (ideas and their history). Ask Claude to refresh them from the atlas.
+- `build.py`: page layout; `style.css`: the look.
 
-## Deploy
+GitHub Pages serves the `main` branch as it is; `CNAME` points zanynik.com here.
 
-Push to GitHub → repo Settings → Pages → deploy from `main` branch, root.
-Add `CNAME` file with `zanynik.com` (already included).
+## Keep out
 
-## Data provenance
-
-- 31 raw notes + 266 voice memo transcripts exported from Google Drive
-- Transcripts were whisper-generated locally (see frontmatter in source .md)
-- Secrets accidentally present in source notes (API keys) were removed and
-  must be rotated by the owner.
+Ideas and projects are public. Sensitive personal details are not: health,
+documents, money, home address, and work that belongs to an employer.
