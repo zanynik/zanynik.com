@@ -113,3 +113,12 @@ summary{cursor:pointer;color:var(--mute);display:flex;align-items:center;gap:8px
 footer{border-top:1px solid var(--line);padding:28px 0;font-size:14px;color:var(--mute)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+
+/* Published works (data/works): blocks approved in slowclaw's Feed */
+.work .block { margin: 2.2rem 0; }
+.work .block h2 { font-size: 1.15rem; }
+.work .block figure { margin: 1rem 0; }
+.work .block img { max-width: 100%; border-radius: 10px; display: block; }
+.work .block figcaption { font-size: .85rem; opacity: .7; margin-top: .4rem; font-style: italic; }
+.work .block-text { white-space: pre-wrap; line-height: 1.6; }
+.work .block-text.script { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .93rem; }

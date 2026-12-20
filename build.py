@@ -8,6 +8,8 @@ repository root, which GitHub Pages serves as they are.
 - src/essays/*.html   essay bodies; the first lines hold tag, title and meta.
 - data/ideas.json     public ideas, exported from the idea atlas.
 - data/journal.json   public history entries for those ideas.
+- data/works/*.json   published works (a script, an essay…): the blocks approved in slowclaw's Feed.
+                      Pictures sit next to the pages in works/<work id>/. Written by the works agent.
 """
 import datetime
 import hashlib
@@ -247,6 +249,37 @@ def essay_page(x):
     return page("essays/" + x["slug"], f"{re.sub('<[^>]+>', '', x['title'])} · zanynik", re.sub("<[^>]+>", "", x["title"]), body)
 
 
+def works():
+    out = []
+    for f in sorted((ROOT / "data/works").glob("*.json")):
+        w = json.loads(f.read_text())
+        if re.fullmatch(r"[a-z0-9][a-z0-9-]{0,80}", w.get("id", "")):
+            out.append(w)
+    return out
+
+
+def work_page(w):
+    script = w.get("kind") == "script"
+    blocks = []
+    for b in sorted(w.get("blocks", []), key=lambda b: b.get("position", 0)):
+        img = b.get("image") or ""
+        pic = (f'<figure><img src="{e(w["id"])}/{e(img)}" alt="{e(b.get("caption", ""))}" loading="lazy">'
+               f'<figcaption>{e(b.get("caption", ""))}</figcaption></figure>') if re.fullmatch(r"[\w-]+\.(png|jpg)", img) else ""
+        blocks.append(f"""<section class="block" id="{e(b.get('id', ''))}">
+<h2>{e(b.get('title', ''))}</h2>
+{pic}
+<div class="block-text{' script' if script else ''}">{e(b.get('body', ''))}</div>
+</section>""")
+    body = f"""<article class="essay work">
+<p class="kind">{e(w.get('kind', 'work').capitalize())}</p>
+<h1>{e(w.get('title', ''))}</h1>
+<p class="meta">{e(w.get('summary', ''))}</p>
+{''.join(blocks)}
+<p class="meta">Grows from my journal: each piece is added here when I approve it.</p>
+</article>"""
+    return page("works/" + w["id"] + ".html", f"{w.get('title', '')} · zanynik", w.get("summary", "") or w.get("title", ""), body)
+
+
 def redirect(to):
     return f'<!DOCTYPE html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url={to}"><link rel="canonical" href="{SITE}/{to}"><title>Moved</title><p>This page moved to <a href="{to}">{to}</a>.</p>\n'
 
@@ -259,9 +292,13 @@ def main():
     (ROOT / "essays").mkdir(exist_ok=True)
     for x in ess:
         (ROOT / "essays" / x["slug"]).write_text(essay_page(x))
+    wk = works()
+    for w in wk:
+        (ROOT / "works").mkdir(exist_ok=True)
+        (ROOT / "works" / (w["id"] + ".html")).write_text(work_page(w))
     for old, new in [("about.html", "index.html#about"), ("now.html", "index.html"), ("archive.html", "index.html#writing")]:
         (ROOT / old).write_text(redirect(new))
-    print(f"built: home, {len(ideas)} ideas, {len(ess)} essays")
+    print(f"built: home, {len(ideas)} ideas, {len(ess)} essays, {len(wk)} works")
 
 
 if __name__ == "__main__":
