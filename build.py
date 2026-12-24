@@ -400,6 +400,8 @@ def works():
                 b["image"] = ""
             if not re.fullmatch(r"[\w-]+\.mp4", b.get("video") or ""):
                 b["video"] = ""
+            if not re.fullmatch(r"[\w-]+\.(png|jpg)", b.get("poster") or ""):
+                b["poster"] = ""
             # The agent's captions name the picture's format first; readers don't need that.
             b["caption"] = re.sub(r"^(Quote card|Storyboard frame|Storyboard): (.)", lambda m: m[2].upper(), b.get("caption") or "")
         w["blocks"] = sorted(blocks, key=lambda b: b.get("position", 0))
@@ -408,14 +410,15 @@ def works():
 
 
 def block_media(b, folder):
-    poster = f"{folder}{e(b['image'])}" if b["image"] else ""
     if b["video"]:
-        media = f'<video src="{folder}{e(b["video"])}"{f" poster={chr(34)}{poster}{chr(34)}" if poster else ""} controls playsinline preload="none"></video>'
-    elif poster:
-        media = f'<div class="pic"><img src="{poster}" alt="{e(b["caption"])}"></div>'
-    else:
-        return ""
-    return f'<figure>{media}<figcaption>{e(b["caption"])}</figcaption></figure>'
+        # The poster is a frame of the film, so the player has the film's shape before it loads.
+        poster = b["poster"] or b["image"]
+        shown = f' poster="{folder}{e(poster)}"' if poster else ""
+        return f'<figure><video src="{folder}{e(b["video"])}"{shown} controls playsinline preload="none"></video></figure>'
+    if b["image"]:
+        return (f'<figure><div class="pic"><img src="{folder}{e(b["image"])}" alt="{e(b["caption"])}"></div>'
+                f'<figcaption>{e(b["caption"])}</figcaption></figure>')
+    return ""
 
 
 def block_text(w, b):
