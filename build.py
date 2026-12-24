@@ -2,14 +2,20 @@
 
     python3 build.py
 
-Writes index.html, ideas.html, essays/*.html and the redirect pages at the
-repository root, which GitHub Pages serves as they are.
+Writes index.html, writing.html, videos.html (once there is a video), projects.html, ideas.html,
+essays/*.html, works/ and the redirect pages at the repository root, which GitHub Pages serves as
+they are.
 
-- src/essays/*.html   essay bodies; the first lines hold tag, title and meta.
+- src/essays/*.html   essay bodies; the first lines hold tag, topic, date, title and meta.
+- images/essays/      a picture for each essay, with the same name as the essay.
 - data/ideas.json     public ideas, exported from the idea atlas.
 - data/journal.json   public history entries for those ideas.
+- data/projects.json  which ideas the Projects page shows, in which group, and one line on each.
 - data/works/*.json   published works (a script, an essay…): the blocks approved in slowclaw's Feed.
-                      Pictures sit next to the pages in works/<work id>/. Written by the works agent.
+                      Pictures and films sit in works/<work id>/. Written by the works agent.
+
+The home page and the Writing and Videos pages fill themselves from src/essays and data/works,
+newest first, so publishing something needs no layout work.
 """
 import datetime
 import hashlib
@@ -33,6 +39,11 @@ STATUS = {
 STEP = {"progress": "Progress", "learning": "Learning", "dead-end": "Dead end", "note": "Note"}
 ORDER = ["building", "exploring", "spark", "shipped", "parked", "dead-end"]
 
+# Topic of the pieces in a work, for the Writing page. A work can also name its own "topic".
+TOPICS = {"moneyless-essays": "Economy", "mind-essays": "Mind", "ai-essays": "AI", "zero-profit-book": "Economy",
+          "slowclaw-vision": "Building", "agentos-design": "Building"}
+HAS_VIDEOS = False  # set in main(): the Videos tab appears with the first published film
+
 e = html.escape
 
 
@@ -40,12 +51,14 @@ def month(ms):
     return datetime.datetime.fromtimestamp(ms / 1000, datetime.timezone.utc).strftime("%b %Y")
 
 
-def page(path, title, desc, body, sky=""):
-    depth = path.count("/")
-    up = "../" * depth
+def page(path, title, desc, body, section=""):
+    up = "../" * path.count("/")
+    tabs = [("writing.html", "Writing"), ("ideas.html", "Ideas"), ("projects.html", "Projects"), ("index.html#about", "About")]
+    if HAS_VIDEOS:
+        tabs.insert(1, ("videos.html", "Videos"))
     nav = "".join(
-        f'<a href="{up}{href}"{" aria-current=page" if path == href else ""}>{label}</a>'
-        for href, label in [("index.html", "Home"), ("ideas.html", "Ideas"), ("index.html#writing", "Writing")]
+        f'<a href="{up}{href}"{" aria-current=page" if href == path else " class=in" if href == section else ""}>{label}</a>'
+        for href, label in tabs
     )
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -60,8 +73,7 @@ def page(path, title, desc, body, sky=""):
 <link rel="stylesheet" href="{up}style.css">
 </head>
 <body>
-<header class="bar{' on-sky' if sky else ''}"><div class="wrap"><a class="me" href="{up}index.html">zanynik</a><nav>{nav}</nav></div></header>
-{sky}
+<header class="bar"><div class="wrap"><a class="me" href="{up}index.html">zanynik</a><nav>{nav}</nav></div></header>
 <main class="wrap">
 {body}
 </main>
@@ -97,9 +109,7 @@ def essays():
         head, body = text.split("-->", 1)
         meta = dict(re.findall(r"(\w+): (.*)", head))
         out.append({"slug": f.name, "body": body.strip(), **meta})
-    order = ["ask-why.html", "a-vision-for-a-fearless-economy.html", "on-building-a-second-brain.html",
-             "ai-as-a-neutral-party.html", "meditation-and-the-ego.html", "the-playbook-of-feelings.html"]
-    return sorted(out, key=lambda x: order.index(x["slug"]) if x["slug"] in order else 99)
+    return out
 
 
 def sky(ideas):
@@ -136,54 +146,167 @@ def sky(ideas):
     return f'<svg class="stars" viewBox="0 0 {w} {h}" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A star map of my ideas"><g class="ties">{"".join(lines)}</g>{"".join(stars)}{labels}</svg>'
 
 
-def home(ideas, by_id, ess):
+def excerpt(text, limit=150):
+    text = " ".join(html.unescape(re.sub("<[^>]+>", "", text)).split())
+    if len(text) <= limit:
+        return text
+    # Whole sentences when they fit, otherwise cut at a word.
+    whole = [m.end() for m in re.finditer(r"[.?!](?= )", text[:limit + 1])]
+    if whole and whole[-1] >= 40:
+        return text[:whole[-1]]
+    return text[:limit].rsplit(" ", 1)[0].rstrip(",;:.–—") + "…"
+
+
+def pieces(ess, wk):
+    """Everything there is to read or watch, newest first."""
+    out = []
+    for x in ess:
+        slug = x["slug"][:-5]
+        pic = f"images/essays/{slug}.svg"
+        out.append({
+            "url": "essays/" + x["slug"], "title": re.sub("<[^>]+>", "", x["title"]), "topic": x.get("topic", "Notes"),
+            "when": x["meta"].split("·")[0].strip(), "sort": x.get("date", ""),
+            "excerpt": x.get("summary") or excerpt(re.search(r"<p>(.*?)</p>", x["body"], re.S).group(1)),
+            "image": pic if (ROOT / pic).exists() else "", "video": "", "article": True, "order": 0,
+        })
+    for w in wk:
+        for b in w["blocks"]:
+            video = b.get("video") or ""
+            image = b.get("image") or ""
+            script = w.get("kind") == "script"
+            out.append({
+                "url": f"works/{w['id']}/{b['id']}.html", "title": b.get("title", ""),
+                "topic": w.get("topic") or TOPICS.get(w["id"]) or ("Stories" if script else "Notes"),
+                "when": datetime.date.fromisoformat(b["published"]).strftime("%-d %b %Y"), "sort": b["published"],
+                "excerpt": b.get("caption", "") if script else excerpt(b.get("body", "")),
+                "image": f"works/{w['id']}/{image}" if image else "", "video": video, "article": not (script and video),
+                "order": -b.get("position", 0),
+            })
+    return sorted(out, key=lambda p: (p["sort"], p["order"]), reverse=True)
+
+
+def card(p, up="", cls="", level=3):
+    pic = f'<img src="{up}{e(p["image"])}" alt="" loading="lazy">' if p["image"] else f'<span class="blank" aria-hidden="true">{e(p["title"])}</span>'
+    play = '<span class="play" aria-hidden="true"></span>' if p["video"] else ""
+    kind = ("Video · " if p["video"] else "") + p["topic"]
+    return f"""<article class="card {cls}" data-topic="{e(p['topic'])}"><a href="{up}{e(p['url'])}">
+<div class="pic">{pic}{play}</div>
+<div class="words"><p class="kind">{e(kind)} <span>· {e(p['when'])}</span></p><h{level}>{e(p['title'])}</h{level}><p class="excerpt">{e(p['excerpt'])}</p></div>
+</a></article>"""
+
+
+def projects(by_id):
+    """The curated list, plus any idea with a repository that nobody has placed yet."""
+    listed = json.loads((ROOT / "data/projects.json").read_text())
+    groups = [(g["title"], [(by_id[p["id"]], p) for p in g["projects"] if p["id"] in by_id]) for g in listed["groups"]]
+    seen = {p["id"] for g in listed["groups"] for p in g["projects"]} | set(listed["hidden"])
+    new = [(i, {"text": excerpt(i.get("summary") or "")}) for i in by_id.values()
+           if i["id"] not in seen and any("github.com/" in l["url"] for l in i.get("links") or [])]
+    if new:
+        groups.append(("More", new))
+    return groups
+
+
+def project_row(i, p):
+    links = "".join(
+        f'<a href="{e(l["url"])}">{"Code" if "github.com/" in l["url"] else "Open"}<span class="sr"> {e(p.get("title") or i["title"])}</span></a>'
+        for l in sorted(i.get("links") or [], key=lambda l: "github.com/" in l["url"]) if l["url"].startswith("https://"))
+    st, col = STATUS.get(i["status"], STATUS["spark"])
+    return f"""<li><div><h3>{e(p.get('title') or i['title'])}</h3><p>{e(p['text'])}</p></div>
+<span class="state"><i class="dot" style="background:{col}"></i>{st}</span><span class="links">{links}</span></li>"""
+
+
+def home(ideas, by_id, all_pieces):
     counts = {s: sum(1 for i in ideas if i["status"] == s) for s in STATUS}
-    moving = counts["building"] + counts["exploring"]
-    mw = by_id.get("moneyless-world")
-    arts = sorted((i for i in ideas if i.get("parent") == "moneyless-world"), key=lambda i: ORDER.index(i["status"]))
-    hero = f"""<section class="sky"><div class="wrap hero">
-<div class="intro">
-<h1>I'm Nikhil. I ask why, and then I build.</h1>
-<p>zanynik is my name on the internet. Most of what I do circles one question: does an economy need money? I work on it as a book, a grocery store, small apps and a lot of journaling. Everything here is open.</p>
-<p class="cta"><a class="btn" href="ideas.html">See all {len(ideas)} ideas</a><a class="btn ghost" href="https://zanynik.github.io/book/">Read the book</a></p>
-<p class="small">{moving} ideas in motion · {counts['shipped']} done · {counts['parked']} parked</p>
-</div>
-{sky(ideas)}
-</div></section>"""
-    links = lambda i: "".join(f'<a href="{e(l["url"])}">{e(l.get("label") or "Link")}</a>' for l in (i.get("links") or []) if l["url"].startswith("https://"))
-    now = [
-        ("App", "slowclaw.social", "The one app I journal into. I talk, it writes it down on the phone, sorts it into spaces, and grows the parts worth keeping into a living book. Next: let those journals feed my idea map.", by_id.get("slowclaw")),
-        ("Tool", "Idea atlas", "A star map of every idea I have, fed by my journal. Each step is marked as progress, a lesson or a dead end, so I don't walk a tested path twice. The Ideas page here is its public side.", by_id.get("atlas")),
-    ]
+    first, rest = all_pieces[0], all_pieces[1:4]
+    featured = [r for _, rows in projects(by_id) for r in rows if r[1].get("home")]
+    films = [p for p in all_pieces if p["video"]][:3]
     body = f"""
-<section class="now">
-<h2>What I'm building now</h2>
-<div class="cols">
-<article class="lead">
-<p class="kind">The big project</p>
-<h3>{e(mw["title"]) if mw else "The Moneyless World"}</h3>
-<p>An economy where money doesn't have to exist, shown and built a piece at a time. Each piece is something you can read, watch, play or use.</p>
-<ul class="arts">{"".join(f'<li><span class="dot" style="background:{STATUS[a["status"]][1]}"></span><a href="ideas.html#{e(a["id"])}">{e(a["title"])}</a> <small>{e(a.get("kind") or "")} · {STATUS[a["status"]][0]}</small></li>' for a in arts if a["status"] in ("building", "exploring", "spark"))}</ul>
-<p class="more"><a href="ideas.html#moneyless-world">All {len(arts)} pieces, with what each has been through →</a></p>
-</article>
-{"".join(f'<article><p class="kind">{k}</p><h3>{t}</h3><p>{d}</p><p class="links">{links(i) if i else ""}</p></article>' for k, t, d, i in now)}
-</div>
+<section class="hello">
+<h1>I'm Nikhil. I ask why, and then I build.</h1>
+<p class="lede">Most of what I do circles one question: does an economy need money? I work on it through essays, a book, a grocery store, small apps and a lot of journaling.</p>
 </section>
 
 <section id="writing">
-<h2>Writing</h2>
-<p class="lede">Short essays. Each one is a chain of whys that didn't stop.</p>
-<ul class="essays">{"".join(f'<li><a href="essays/{x["slug"]}"><b>{x["title"]}</b></a><small>{x["tag"]}</small></li>' for x in ess)}</ul>
+<div class="top"><h2>Latest</h2><a href="writing.html">All writing →</a></div>
+<div class="latest">{card(first, cls="big")}<div class="side">{"".join(card(p, cls="row") for p in rest)}</div></div>
+</section>
+{f'<section><div class="top"><h2>Videos</h2><a href="videos.html">All videos →</a></div><div class="cards">{"".join(card(p) for p in films)}</div></section>' if films else ""}
+<section>
+<div class="sky"><div>
+<h2>{len(ideas)} ideas, one map</h2>
+<p>Every star is an idea of mine, from first spark to done, parked or dead end. Tap one to see its path so far.</p>
+<p class="small">{counts['building']} being built · {counts['exploring']} being explored · {counts['shipped']} done</p>
+<a class="btn" href="ideas.html">Browse the ideas</a>
+</div>
+{sky(ideas)}
+</div></section>
+
+<section>
+<div class="top"><h2>Projects</h2><a href="projects.html">All projects and code →</a></div>
+<ul class="projects">{"".join(project_row(i, p) for i, p in featured)}</ul>
 </section>
 
 <section class="about" id="about">
 <h2>About me</h2>
-<p>I live in Munich. By day I work where energy meets software; the rest of the time I build my own things. I became a dad in January 2026.</p>
-<blockquote>"Ask why? And don't stop at understanding. Ask more whys, to see if there's a way to make life easy for all. Catch yourself if you find yourself justifying existing ways."</blockquote>
-<p>That note is the closest thing I have to a manifesto. I think out loud into a voice recorder, journal it, and turn what holds up into books, apps and experiments. Most of my work is open source on <a href="https://github.com/zanynik">GitHub</a>.</p>
+<div><p>I live in Munich. By day I work where energy meets software; the rest of the time I build my own things. I became a dad in January 2026.</p>
+<p>I think out loud into a voice recorder, journal it, and turn what holds up into books, apps and experiments. zanynik is my name on the internet, and most of my work is open source.</p>
+<blockquote>"Ask why? And don't stop at understanding. Ask more whys, to see if there's a way to make life easy for all."</blockquote>
+<p class="links"><a href="https://github.com/zanynik">GitHub</a><a href="https://zanynik.github.io/book/">The book</a><a href="https://slowclaw.social">slowclaw.social</a></p></div>
 </section>
 """
-    return page("index.html", "Nikhil · zanynik", "Nikhil (zanynik): ideas, projects and writing on an economy without money, AI and building things.", body, hero)
+    return page("index.html", "Nikhil · zanynik", "Nikhil (zanynik): ideas, projects and writing on an economy without money, AI and building things.", body)
+
+
+def writing_page(all_pieces, wk):
+    arts = [p for p in all_pieces if p["article"]]
+    topics = sorted({p["topic"] for p in arts}, key=lambda t: (-sum(p["topic"] == t for p in arts), t))
+    chips = "".join(f'<button type="button" data-show="{e(t)}" aria-pressed="false">{e(t)}</button>' for t in topics)
+    series = "".join(f'<li><a href="works/{e(w["id"])}.html"><b>{e(w["title"])}</b><span>{e(w.get("summary", ""))}</span></a></li>' for w in wk if len(w["blocks"]) > 1)
+    body = f"""
+<section class="head">
+<h1>Writing</h1>
+<p class="lede">Short essays, newest first. Each one is a chain of whys that didn't stop.</p>
+<div class="chips" hidden><button type="button" data-show="" aria-pressed="true">All</button>{chips}</div>
+<div class="cards">{"".join(card(p, level=2) for p in arts)}</div>
+</section>
+<section>
+<h2>Longer reads</h2>
+<ul class="series"><li><a href="https://zanynik.github.io/book/"><b>Zero Profit, a book in progress</b><span>From a grocery store to a village without money, and what humans might become there.</span></a></li>{series}</ul>
+</section>
+<script>
+const chips=document.querySelector('.chips'),all=[...chips.children];chips.hidden=false;
+chips.addEventListener('click',ev=>{{const b=ev.target.closest('button');if(!b)return;
+all.forEach(x=>x.setAttribute('aria-pressed',x===b));
+document.querySelectorAll('.cards .card').forEach(c=>c.hidden=!!b.dataset.show&&c.dataset.topic!==b.dataset.show)}});
+</script>
+"""
+    return page("writing.html", "Writing · zanynik", "Essays by Nikhil (zanynik) on economy, AI, mind and society.", body)
+
+
+def videos_page(films):
+    body = f"""
+<section class="head">
+<h1>Videos</h1>
+<p class="lede">Short films made from my scenes and essays, newest first.</p>
+<div class="cards">{"".join(card(p, level=2) for p in films)}</div>
+</section>
+"""
+    return page("videos.html", "Videos · zanynik", "Short films by Nikhil (zanynik).", body)
+
+
+def projects_page(by_id):
+    groups = "".join(
+        f'<section><h2>{e(t)}</h2><ul class="projects">{"".join(project_row(i, p) for i, p in rows)}</ul></section>'
+        for t, rows in projects(by_id) if rows)
+    body = f"""
+<section class="head">
+<h1>Projects</h1>
+<p class="lede">Things I've built or am building. The code is open, and there is more on <a href="https://github.com/zanynik">my GitHub</a>.</p>
+</section>
+{groups}
+"""
+    return page("projects.html", "Projects · zanynik", "Apps, tools and experiments by Nikhil (zanynik), with their code.", body)
 
 
 def idea_card(i, kids_of):
@@ -226,7 +349,7 @@ def ideas_page(ideas, by_id):
     )
     updated = max(i["updated"] for i in ideas)
     body = f"""
-<section class="ideas-head">
+<section class="head">
 <h1>Ideas</h1>
 <p class="lede">Every idea I have, and where each one stands. The ones I tested and dropped stay here too: a dead end is also a lesson, and it stops me walking the same path twice. Open any idea to see its path.</p>
 <p class="legend">{legend}</p>
@@ -238,46 +361,103 @@ def ideas_page(ideas, by_id):
     return page("ideas.html", "Ideas · zanynik", "Every idea and project Nikhil (zanynik) is working on, with where each stands and what has been tried.", body)
 
 
-def essay_page(x):
+def keep_reading(url, all_pieces):
+    others = [p for p in all_pieces if p["url"] != url][:3]
+    up = "../" * url.count("/")
+    return f'<section class="next"><h2>Keep reading</h2><div class="cards">{"".join(card(p, up) for p in others)}</div></section>'
+
+
+def essay_page(x, all_pieces):
+    path = "essays/" + x["slug"]
+    pic = f"images/essays/{x['slug'][:-5]}.svg"
+    title = re.sub("<[^>]+>", "", x["title"])
     body = f"""<article class="essay">
-<a class="back" href="../index.html#writing">← Writing</a>
-<p class="kind">{x['tag']}</p>
+<a class="back" href="../writing.html">← Writing</a>
+<p class="kind">{x['topic']}</p>
 <h1>{x['title']}</h1>
 <p class="meta">{x['meta']}</p>
+{f'<div class="pic"><img src="../{pic}" alt=""></div>' if (ROOT / pic).exists() else ''}
 {x['body']}
-</article>"""
-    return page("essays/" + x["slug"], f"{re.sub('<[^>]+>', '', x['title'])} · zanynik", re.sub("<[^>]+>", "", x["title"]), body)
+</article>
+{keep_reading(path, all_pieces)}"""
+    return page(path, f"{title} · zanynik", title, body, "writing.html")
 
 
 def works():
+    """Read the published works. A block without a "published" date gets today's, written back to its file."""
     out = []
     for f in sorted((ROOT / "data/works").glob("*.json")):
         w = json.loads(f.read_text())
-        if re.fullmatch(r"[a-z0-9][a-z0-9-]{0,80}", w.get("id", "")):
-            out.append(w)
+        if not re.fullmatch(r"[a-z0-9][a-z0-9-]{0,80}", w.get("id", "")):
+            continue
+        blocks = [b for b in w.get("blocks", []) if re.fullmatch(r"[A-Za-z0-9][\w-]{0,80}", b.get("id", ""))]
+        if any(not b.get("published") for b in blocks):
+            for b in blocks:
+                b["published"] = b.get("published") or datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+            f.write_text(json.dumps(w, ensure_ascii=False, indent=2) + "\n")
+        for b in blocks:
+            if not re.fullmatch(r"[\w-]+\.(png|jpg)", b.get("image") or ""):
+                b["image"] = ""
+            if not re.fullmatch(r"[\w-]+\.mp4", b.get("video") or ""):
+                b["video"] = ""
+            # The agent's captions name the picture's format first; readers don't need that.
+            b["caption"] = re.sub(r"^(Quote card|Storyboard frame|Storyboard): (.)", lambda m: m[2].upper(), b.get("caption") or "")
+        w["blocks"] = sorted(blocks, key=lambda b: b.get("position", 0))
+        out.append(w)
     return out
 
 
-def work_page(w):
-    script = w.get("kind") == "script"
-    blocks = []
-    for b in sorted(w.get("blocks", []), key=lambda b: b.get("position", 0)):
-        img = b.get("image") or ""
-        pic = (f'<figure><img src="{e(w["id"])}/{e(img)}" alt="{e(b.get("caption", ""))}" loading="lazy">'
-               f'<figcaption>{e(b.get("caption", ""))}</figcaption></figure>') if re.fullmatch(r"[\w-]+\.(png|jpg)", img) else ""
-        blocks.append(f"""<section class="block" id="{e(b.get('id', ''))}">
-<h2>{e(b.get('title', ''))}</h2>
-{pic}
-<div class="block-text{' script' if script else ''}">{e(b.get('body', ''))}</div>
-</section>""")
+def block_media(b, folder):
+    poster = f"{folder}{e(b['image'])}" if b["image"] else ""
+    if b["video"]:
+        media = f'<video src="{folder}{e(b["video"])}"{f" poster={chr(34)}{poster}{chr(34)}" if poster else ""} controls playsinline preload="none"></video>'
+    elif poster:
+        media = f'<div class="pic"><img src="{poster}" alt="{e(b["caption"])}"></div>'
+    else:
+        return ""
+    return f'<figure>{media}<figcaption>{e(b["caption"])}</figcaption></figure>'
+
+
+def block_text(w, b):
+    if w.get("kind") == "script":
+        return f'<div class="block-text script">{e(b.get("body", ""))}</div>'
+    paras = re.split(r"\n\s*\n", b.get("body", "").strip())
+    return '<div class="block-text">' + "".join(f"<p>{e(p)}</p>" for p in paras) + "</div>"
+
+
+def block_page(w, b, all_pieces):
+    """One piece on a page of its own: what the cards link to."""
+    path = f"works/{w['id']}/{b['id']}.html"
+    p = next(p for p in all_pieces if p["url"] == path)
+    tab, label = ("writing.html", "Writing") if p["article"] else ("videos.html", "Videos")
+    many = len(w["blocks"]) > 1
     body = f"""<article class="essay work">
-<p class="kind">{e(w.get('kind', 'work').capitalize())}</p>
+<a class="back" href="../../{tab}">← {label}</a>
+<p class="kind">{e(p['topic'])}</p>
+<h1>{e(b.get('title', ''))}</h1>
+<p class="meta">{e(p['when'])}{f' · part of <a href="../{e(w["id"])}.html">{e(w["title"])}</a>' if many else ''}</p>
+{block_media(b, "")}
+{block_text(w, b)}
+</article>
+{keep_reading(path, all_pieces)}"""
+    return page(path, f"{b.get('title', '')} · zanynik", p["excerpt"] or b.get("title", ""), body, tab)
+
+
+def work_page(w):
+    """The whole work on one page, in order. slowclaw links here with #<block id>."""
+    blocks = "".join(f"""<section class="block" id="{e(b['id'])}">
+<h2>{e(b.get('title', ''))}</h2>
+{block_media(b, w["id"] + "/")}
+{block_text(w, b)}
+</section>""" for b in w["blocks"])
+    body = f"""<article class="essay work">
+<a class="back" href="../writing.html">← Writing</a>
+<p class="kind">Collection</p>
 <h1>{e(w.get('title', ''))}</h1>
 <p class="meta">{e(w.get('summary', ''))}</p>
-{''.join(blocks)}
-<p class="meta">Grows from my journal: each piece is added here when I approve it.</p>
+{blocks}
 </article>"""
-    return page("works/" + w["id"] + ".html", f"{w.get('title', '')} · zanynik", w.get("summary", "") or w.get("title", ""), body)
+    return page("works/" + w["id"] + ".html", f"{w.get('title', '')} · zanynik", w.get("summary", "") or w.get("title", ""), body, "writing.html")
 
 
 def redirect(to):
@@ -285,20 +465,33 @@ def redirect(to):
 
 
 def main():
+    global HAS_VIDEOS
     ideas, by_id = load()
-    ess = essays()
-    (ROOT / "index.html").write_text(home(ideas, by_id, ess))
-    (ROOT / "ideas.html").write_text(ideas_page(ideas, by_id))
-    (ROOT / "essays").mkdir(exist_ok=True)
+    ess, wk = essays(), works()
+    found = pieces(ess, wk)
+    films = [p for p in found if p["video"]]
+    HAS_VIDEOS = bool(films)
+    out = {
+        "index.html": home(ideas, by_id, found),
+        "writing.html": writing_page(found, wk),
+        "projects.html": projects_page(by_id),
+        "ideas.html": ideas_page(ideas, by_id),
+        "about.html": redirect("index.html#about"),
+        "now.html": redirect("projects.html"),
+        "archive.html": redirect("writing.html"),
+    }
+    if films:
+        out["videos.html"] = videos_page(films)
     for x in ess:
-        (ROOT / "essays" / x["slug"]).write_text(essay_page(x))
-    wk = works()
+        out["essays/" + x["slug"]] = essay_page(x, found)
     for w in wk:
-        (ROOT / "works").mkdir(exist_ok=True)
-        (ROOT / "works" / (w["id"] + ".html")).write_text(work_page(w))
-    for old, new in [("about.html", "index.html#about"), ("now.html", "index.html"), ("archive.html", "index.html#writing")]:
-        (ROOT / old).write_text(redirect(new))
-    print(f"built: home, {len(ideas)} ideas, {len(ess)} essays, {len(wk)} works")
+        out[f"works/{w['id']}.html"] = work_page(w)
+        for b in w["blocks"]:
+            out[f"works/{w['id']}/{b['id']}.html"] = block_page(w, b, found)
+    for path, text in out.items():
+        (ROOT / path).parent.mkdir(parents=True, exist_ok=True)
+        (ROOT / path).write_text(text)
+    print(f"built: {len(out)} pages, {len(ideas)} ideas, {len(found)} pieces, {len(films)} of them videos")
 
 
 if __name__ == "__main__":

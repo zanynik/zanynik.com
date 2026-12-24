@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Writing · zanynik</title>
+<meta name="description" content="Essays by Nikhil (zanynik) on economy, AI, mind and society.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='22' fill='%23ff5b4a'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar"><div class="wrap"><a class="me" href="index.html">zanynik</a><nav><a href="writing.html" aria-current=page>Writing</a><a href="ideas.html">Ideas</a><a href="projects.html">Projects</a><a href="index.html#about">About</a></nav></div></header>
+<main class="wrap">
+
+<section class="head">
+<h1>Writing</h1>
+<p class="lede">Short essays, newest first. Each one is a chain of whys that didn't stop.</p>
+<div class="chips" hidden><button type="button" data-show="" aria-pressed="true">All</button><button type="button" data-show="Economy" aria-pressed="false">Economy</button><button type="button" data-show="AI" aria-pressed="false">AI</button><button type="button" data-show="Mind" aria-pressed="false">Mind</button><button type="button" data-show="Society" aria-pressed="false">Society</button></div>
+<div class="cards"><article class="card " data-topic="Economy"><a href="works/moneyless-essays/me-root-cause.html">
+<div class="pic"><img src="works/moneyless-essays/me-root-cause.png" alt="" loading="lazy"></div>
+<div class="words"><p class="kind">Economy <span>· 24 Dec 2026</span></p><h2>One root cause</h2><p class="excerpt">When people talk about what is wrong with the world, the list is long: deep poverty, inequality, climate change, cruelty to animals, wars and the…</p></div>
+</a></article><article class="card " data-topic="Economy"><a href="works/moneyless-essays/me-bakery.html">
+<div class="pic"><img src="works/moneyless-essays/me-bakery.png" alt="" loading="lazy"></div>
+<div class="words"><p class="kind">Economy <span>· 24 Dec 2026</span></p><h2>Will AI open the bakery?</h2><p class="excerpt">The big AI companies are making AI better at everything. So why would the human knack for spotting a business be spared?</p></div>
+</a></article><article class="card " data-topic="Economy"><a href="works/moneyless-essays/me-love-hate-ai.html">
+<div class="pic"><img src="works/moneyless-essays/me-love-hate-ai.png" alt="" loading="lazy"></div>
+<div class="words"><p class="kind">Economy <span>· 24 Dec 2026</span></p><h2>Why some people love AI and others hate it</h2><p class="excerpt">In Vipassana there is a word for the deep habits of the mind: sankharas.</p></div>
+</a></article><article class="card " data-topic="AI"><a href="essays/on-building-a-second-brain.html">
+<div class="pic"><img src="images/essays/on-building-a-second-brain.svg" alt="" loading="lazy"></div>
+<div class="words"><p class="kind">AI <span>· February 2026</span></p><h2>On Building a Second Brain</h2><p class="excerpt">Everything I make starts the same way: I&#x27;m walking somewhere, an idea arrives, and I press record.</p></div>
+</a></article><article class="card " data-topic="Mind"><a href="essays/meditation-and-the-ego.html">
+<div class="pic"><img src="images/essays/meditation-and-the-ego.svg" alt="" loading="lazy"></div>
+<div class="words"><p class="kind">Mind <span>· January 2026</span></p><h2>Meditation and the Ego</h2><p class="excerpt">The clearest experiment I run on myself has a sample size of one and a very reliable result.</p></div>
+</a></article><article class="card " data-topic="Economy"><a href="essays/a-vision-for-a-fearless-economy.html">
+<div class="pic"><img src="images/essays/a-vision-for-a-fearless-economy.svg" alt="" loading="lazy"></div>
+<div class="words"><p class="kind">Economy <span>· 2025–2026</span></p><h2>A Vision for a Fearless Economy</h2><p class="excerpt">It started with a documentary about a Nobel laureate and ended with a question about whether money itself could dissolve.</p></div>
+</a></article><article class="card " data-topic="AI"><a href="essays/ai-as-a-neutral-party.html">
+<div class="pic"><img src="images/essays/ai-as-a-neutral-party.svg" alt="" loading="lazy"></div>
+<div class="words"><p class="kind">AI <span>· 2025</span></p><h2>AI as a Neutral Party</h2><p class="excerpt">Every meeting has the same problem: the loudest people decide.</p></div>
+</a></article><article class="card " data-topic="Society"><a href="essays/the-playbook-of-feelings.html">
+<div class="pic"><img src="images/essays/the-playbook-of-feelings.svg" alt="" loading="lazy"></div>
+<div class="words"><p class="kind">Society <span>· 2025</span></p><h2>The Playbook of Feelings</h2><p class="excerpt">It&#x27;s a short note — four lines and a question — but it reframed how I read every political headline since.</p></div>
+</a></article><article class="card " data-topic="Mind"><a href="essays/ask-why.html">
+<div class="pic"><img src="images/essays/ask-why.svg" alt="" loading="lazy"></div>
+<div class="words"><p class="kind">Mind <span>· Undated note</span></p><h2>Ask Why — And Don&#x27;t Stop</h2><p class="excerpt">Most whys end in a defence of how things already are. That is the exact spot to keep digging.</p></div>
+</a></article></div>
+</section>
+<section>
+<h2>Longer reads</h2>
+<ul class="series"><li><a href="https://zanynik.github.io/book/"><b>Zero Profit, a book in progress</b><span>From a grocery store to a village without money, and what humans might become there.</span></a></li><li><a href="works/moneyless-essays.html"><b>Essays on a moneyless economy</b><span>Short essays on money, profit and AI, from the journals.</span></a></li></ul>
+</section>
+<script>
+const chips=document.querySelector('.chips'),all=[...chips.children];chips.hidden=false;
+chips.addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;
+all.forEach(x=>x.setAttribute('aria-pressed',x===b));
+document.querySelectorAll('.cards .card').forEach(c=>c.hidden=!!b.dataset.show&&c.dataset.topic!==b.dataset.show)});
+</script>
+
+</main>
+<footer><div class="wrap">
+<span>Nikhil · zanynik</span>
+<a href="https://github.com/zanynik">GitHub</a>
+<a href="https://zanynik.github.io/book/">The book</a>
+<a href="https://slowclaw.social">slowclaw.social</a>
+<a href="https://github.com/zanynik/zanynik.com">Source of this site</a>
+</div></footer>
+</body>
+</html>
