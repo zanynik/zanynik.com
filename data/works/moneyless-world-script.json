@@ -1,0 +1,19 @@
+{
+  "id": "moneyless-world-script",
+  "title": "The Moneyless World: script",
+  "kind": "script",
+  "summary": "A screenplay, scene by scene: a worker crossing into a world without money, the serves boards in the store, friends arguing through a night about ending money.",
+  "blocks": [
+    {
+      "id": "mws-the-rope",
+      "position": 70,
+      "title": "Scene 7: The open door",
+      "body": "INT. SMALL KITCHEN – NIGHT, CONTINUOUS\n\nSara's question hangs there. Dev's phone buzzes on the table. He reads it and shuts his eyes.\n\nDEV\nMy boss. Can I work Sunday.\n\nSARA\nThat's your only day off.\n\nDEV\n(already typing)\nI said yes.\n\nMAYA\nDid you want to?\n\nDEV\nNo. But no Sunday, no rent. No rent, no dinner.\n\nMAYA\nThe man in my village has that too. The one with the wet wallet. He gets stuck in the shop.\n\nINT. VILLAGE STORE – EVENING\n\nARJUN stands at the counter, trousers still damp from the sea, a loaf under his arm. He holds out the dripping wallet. RAVI is stacking crates.\n\nARJUN\nHow much?\n\nRAVI\nAre you hungry?\n\nARJUN\nYes.\n\nRAVI\nThen take it.\n\nArjun doesn't move. NILA sits on the counter, swinging her legs. She looks at the door. At him.\n\nNILA\nThe door's open.\n\nARJUN\nI haven't paid.\n\nNILA\n(to her father)\nIs he stuck?\n\nRAVI\nA little. It takes a few days.\n\nArjun takes one step towards the door. Stops. Waits for somebody to shout.\n\nNobody shouts.\n\nHe takes a bite of the bread, right there in the doorway. Then he starts to laugh, and has to hold on to the frame.\n\nINT. SMALL KITCHEN – NIGHT\n\nMaya lifts a pot of rice off the stove and sets it down by the ten-euro note.\n\nMAYA\nThat's how you un-forget. Nobody explained it to him. He ate, and no bill came.\n\nDEV\nNice. My landlord will still send one.\n\nMAYA\nHe will. So one person can't just stop. Somebody has to open that shop first.\n\nKABIR\nAnd if nobody does?\n\nMAYA\nThen Dev works Sunday.\n\nNobody laughs. She hands out six spoons.\n\nMAYA (CONT'D)\nSay it's open already. Bread, rent, all of it, for everyone. What would you do on Monday?\n\nDev looks at his phone. He turns it face down, on top of the ten-euro note.",
+      "caption": "Storyboard: Arjun at the counter with a loaf and a dripping wallet; the door is open, and nobody has asked him to pay.",
+      "image": "mws-the-rope.png",
+      "published": "2026-12-25",
+      "video": "mws-the-rope.mp4",
+      "poster": "mws-the-rope-poster.jpg"
+    }
+  ]
+}

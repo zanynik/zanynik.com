@@ -1,0 +1,18 @@
+{
+  "id": "ai-essays",
+  "title": "Notes on AI",
+  "kind": "essay",
+  "summary": "What AI is doing to discovery, code, the web and the economy.",
+  "topic": "AI",
+  "blocks": [
+    {
+      "id": "ai-energy",
+      "position": 40,
+      "title": "Energy became intelligence",
+      "body": "Walking around a big AI conference, the clearest way I found to understand it all is as a layer cake. At the bottom, energy. On it, the chips and data centres. On those, the models, which turn energy into tokens of intelligence. On top, the applications, digital and now physical: robots walking, sorting, picking.\n\nSo that is the revolution: energy has become intelligence. And it is not really a wonder. We are biological machines that evolved by eating energy and became intelligent over time. Intelligence was always in nature. Now silicon makes it too, and we want to put it into every field.\n\nThe business underneath is a flywheel: sell the dream, give away tools and open models so people build, sell the hardware they build on, and use the money to make the next generation. And it isn't a fake dream; people do build amazing things.\n\nBut the old question stays. Everyone at the conference is paying someone, to serve someone, who pays someone else, all in the name of making life better. Is it getting better? There is still poverty, and nature is still being destroyed, partly to power these very machines. Every good comes with its shadow. I don't yet know where zero-profit fits in this picture. That is the question I am taking home.",
+      "caption": "Quote card: a layer cake of energy, chips and models with a robot on top, its shadow falling over bare trees.",
+      "image": "ai-energy.png",
+      "published": "2026-12-25"
+    }
+  ]
+}
