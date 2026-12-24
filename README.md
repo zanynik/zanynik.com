@@ -5,16 +5,26 @@ working on, and my writing.
 
 ## Pages
 
-- `index.html`: home: intro, what I'm building now, writing, about.
+- `index.html`: home: intro, the latest pieces, the idea map, projects, about.
+- `writing.html`: every article, newest first, by topic. Each has a page in `essays/` or `works/`.
+- `videos.html`: every film. The page and its tab appear with the first published one.
 - `ideas.html`: every public idea from my idea atlas, with where it stands and its path so far.
-- `essays/`: short essays.
+- `projects.html`: what I've built, with links to the code.
 - `about.html`, `now.html`, `archive.html`: forward to the new pages.
 
 ## Editing
 
-Everything above is generated. Edit the sources and run `python3 build.py` (standard library only):
+Everything above is generated. Edit the sources and run `python3 build.py` (standard library only).
+The home, Writing and Videos pages pick up new pieces by themselves.
 
-- `src/essays/*.html`: essay bodies; the first lines hold tag, title and meta.
+- `src/essays/*.html`: essay bodies; the first lines hold tag, topic, date (for sorting), title,
+  meta and, if the opening doesn't work as a teaser, summary.
+- `images/essays/`: a 960×470 picture for each essay, with the essay's name.
+- `data/works/*.json`: published works, written by slowclaw's works agent. Each block has `id`,
+  `position`, `title`, `body`, `caption`, `published` (a date; today's is filled in when missing),
+  and optionally `image` and `video`, file names in `works/<work id>/`. A work can set `topic`.
+- `data/projects.json`: the Projects page. `home` puts a project on the home page. An idea with a
+  repository that isn't listed shows up under "More".
 - `data/ideas.json`, `data/journal.json`: the public part of the idea atlas
   (ideas and their history). Ask Claude to refresh them from the atlas.
 - `build.py`: page layout; `style.css`: the look.

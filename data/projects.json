@@ -1,0 +1,71 @@
+{
+ "groups": [
+  {
+   "title": "The Moneyless World",
+   "projects": [
+    {
+     "id": "zp-book",
+     "title": "Zero Profit",
+     "text": "A book in progress: from a grocery store to a village without money, with animated diagrams.",
+     "home": true
+    },
+    {
+     "id": "price-gap",
+     "title": "Hyderabad price-gap tracker",
+     "text": "What Hyderabad households pay for staples next to what the same goods sell for at wholesale markets, updated daily.",
+     "home": true
+    },
+    {
+     "id": "mw-shop",
+     "title": "Zero Profit shop",
+     "text": "The Zero Profit foundation website and its shop on ONDC, the open commerce network in India. Not taking orders yet."
+    },
+    {
+     "id": "collabai",
+     "title": "collabai",
+     "text": "Chat with an AI about economic ideas; the new ones get added to a shared, living whitepaper."
+    }
+   ]
+  },
+  {
+   "title": "Apps and tools",
+   "projects": [
+    {
+     "id": "slowclaw",
+     "title": "slowclaw.social",
+     "text": "The app I journal into. I talk, it writes it down on the phone, sorts it into spaces and grows the best parts into finished work.",
+     "home": true
+    },
+    {
+     "id": "agentos",
+     "title": "AgentOS",
+     "text": "Build software bigger than a model can hold in its head, one small working step at a time.",
+     "home": true
+    },
+    {
+     "id": "atlas",
+     "title": "Idea atlas",
+     "text": "The map of all my ideas, fed by my journal. The Ideas page here is its public side."
+    }
+   ]
+  },
+  {
+   "title": "Earlier experiments",
+   "projects": [
+    {
+     "id": "translator",
+     "title": "German live translator",
+     "text": "Listens to spoken German and shows a word-by-word English translation, fully offline."
+    },
+    {
+     "id": "peepsgpt",
+     "title": "peepsGPT",
+     "text": "Meet people near you who care about the same things."
+    }
+   ]
+  }
+ ],
+ "hidden": [
+  "website"
+ ]
+}
