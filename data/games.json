@@ -1,0 +1,10 @@
+[
+  {
+    "path": "play/empty-pockets/",
+    "title": "Empty Pockets",
+    "cover": "play/empty-pockets/cover.jpg",
+    "summary": "You land on an island with 20 coins. Nobody there knows what they're for, and they're terribly heavy. Skip them across the sea, borrow a bicycle, knock down a hotel made of sugar, and get to the top of the mountain in time for dinner.",
+    "note": "In the browser, on a phone or a computer. Half an hour or so, and it remembers where you were.",
+    "from": {"url": "works/moneyless-world-script.html", "title": "The Moneyless World"}
+  }
+]
