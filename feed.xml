@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>zanynik</title>
+<link>https://zanynik.com/</link>
+<description>Essays and short films by Nikhil (zanynik) on economy, AI, mind and society.</description>
+<language>en</language>
+<atom:link href="https://zanynik.com/feed.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0700</lastBuildDate>
+<item>
+<title>Energy became intelligence</title>
+<link>https://zanynik.com/works/ai-essays/ai-energy.html</link>
+<guid>https://zanynik.com/works/ai-essays/ai-energy.html</guid>
+<pubDate>Fri, 25 Dec 2026 00:00:00 +0700</pubDate>
+<category>AI</category>
+<description>Walking around a big AI conference, the clearest way I found to understand it all is as a layer cake. At the bottom, energy.</description>
+<content:encoded>&lt;p&gt;&lt;img src=&quot;https://zanynik.com/works/ai-essays/ai-energy.png&quot; alt=&quot;&quot;&gt;&lt;/p&gt;&lt;div class=&quot;block-text&quot;&gt;&lt;p&gt;Walking around a big AI conference, the clearest way I found to understand it all is as a layer cake. At the bottom, energy. On it, the chips and data centres. On those, the models, which turn energy into tokens of intelligence. On top, the applications, digital and now physical: robots walking, sorting, picking.&lt;/p&gt;&lt;p&gt;So that is the revolution: energy has become intelligence. And it is not really a wonder. We are biological machines that evolved by eating energy and became intelligent over time. Intelligence was always in nature. Now silicon makes it too, and we want to put it into every field.&lt;/p&gt;&lt;p&gt;The business underneath is a flywheel: sell the dream, give away tools and open models so people build, sell the hardware they build on, and use the money to make the next generation. And it isn&amp;#x27;t a fake dream; people do build amazing things.&lt;/p&gt;&lt;p&gt;But the old question stays. Everyone at the conference is paying someone, to serve someone, who pays someone else, all in the name of making life better. Is it getting better? There is still poverty, and nature is still being destroyed, partly to power these very machines. Every good comes with its shadow. I don&amp;#x27;t yet know where zero-profit fits in this picture. That is the question I am taking home.&lt;/p&gt;&lt;/div&gt;</content:encoded>
+</item>
+<item>
+<title>Expression is the practice</title>
+<link>https://zanynik.com/works/mind-essays/mind-expression.html</link>
+<guid>https://zanynik.com/works/mind-essays/mind-expression.html</guid>
+<pubDate>Fri, 25 Dec 2026 00:00:00 +0700</pubDate>
+<category>Mind</category>
+<description>Before I put on my earphones this morning, my head was full of thoughts, rich ones, half in another language, half in no language at all.</description>
+<content:encoded>&lt;p&gt;&lt;img src=&quot;https://zanynik.com/works/mind-essays/mind-expression.png&quot; alt=&quot;&quot;&gt;&lt;/p&gt;&lt;div class=&quot;block-text&quot;&gt;&lt;p&gt;Before I put on my earphones this morning, my head was full of thoughts, rich ones, half in another language, half in no language at all. As soon as I started speaking English into the microphone, half of them were gone.&lt;/p&gt;&lt;p&gt;That is fine. That is the practice. Journaling is learning to bring out what is inside, in whatever form it comes, without caring how it sounds.&lt;/p&gt;&lt;p&gt;It matters more now than ever. People have always expressed themselves: in painting, in singing, in writing, and lately in code. Each needed years of skill. Now, if you can hum the tune of a feeling, AI can help it become a song. If you can scribble a picture, it can become an illustration. If you can say an idea clearly, it can become an app.&lt;/p&gt;&lt;p&gt;The hard part is no longer the craft. It is the expression: noticing what you feel, in the cracks of the mind, and putting it outside yourself. Hard work and practice still take you far. But the playing field is levelling, and the people who will make the most are the ones who practise saying what they mean.&lt;/p&gt;&lt;/div&gt;</content:encoded>
+</item>
+<item>
+<title>Scene 7: The open door</title>
+<link>https://zanynik.com/works/moneyless-world-script/mws-the-rope.html</link>
+<guid>https://zanynik.com/works/moneyless-world-script/mws-the-rope.html</guid>
+<pubDate>Fri, 25 Dec 2026 00:00:00 +0700</pubDate>
+<category>Stories</category>
+<description>Arjun at the counter with a loaf and a dripping wallet; the door is open, and nobody has asked him to pay.</description>
+<content:encoded>&lt;p&gt;&lt;a href=&quot;https://zanynik.com/works/moneyless-world-script/mws-the-rope.html&quot;&gt;Watch the film&lt;/a&gt;&lt;/p&gt;&lt;div class=&quot;block-text script&quot;&gt;INT. SMALL KITCHEN – NIGHT, CONTINUOUS&lt;br&gt;
+&lt;br&gt;
+Sara&amp;#x27;s question hangs there. Dev&amp;#x27;s phone buzzes on the table. He reads it and shuts his eyes.&lt;br&gt;
+&lt;br&gt;
+DEV&lt;br&gt;
+My boss. Can I work Sunday.&lt;br&gt;
+&lt;br&gt;
+SARA&lt;br&gt;
+That&amp;#x27;s your only day off.&lt;br&gt;
+&lt;br&gt;
+DEV&lt;br&gt;
+(already typing)&lt;br&gt;
+I said yes.&lt;br&gt;
+&lt;br&gt;
+MAYA&lt;br&gt;
+Did you want to?&lt;br&gt;
+&lt;br&gt;
+DEV&lt;br&gt;
+No. But no Sunday, no rent. No rent, no dinner.&lt;br&gt;
+&lt;br&gt;
+MAYA&lt;br&gt;
+The man in my village has that too. The one with the wet wallet. He gets stuck in the shop.&lt;br&gt;
+&lt;br&gt;
+INT. VILLAGE STORE – EVENING&lt;br&gt;
+&lt;br&gt;
+ARJUN stands at the counter, trousers still damp from the sea, a loaf under his arm. He holds out the dripping wallet. RAVI is stacking crates.&lt;br&gt;
+&lt;br&gt;
+ARJUN&lt;br&gt;
+How much?&lt;br&gt;
+&lt;br&gt;
+RAVI&lt;br&gt;
+Are you hungry?&lt;br&gt;
+&lt;br&gt;
+ARJUN&lt;br&gt;
+Yes.&lt;br&gt;
+&lt;br&gt;
+RAVI&lt;br&gt;
+Then take it.&lt;br&gt;
+&lt;br&gt;
+Arjun doesn&amp;#x27;t move. NILA sits on the counter, swinging her legs. She looks at the door. At him.&lt;br&gt;
+&lt;br&gt;
+NILA&lt;br&gt;
+The door&amp;#x27;s open.&lt;br&gt;
+&lt;br&gt;
+ARJUN&lt;br&gt;
+I haven&amp;#x27;t paid.&lt;br&gt;
+&lt;br&gt;
+NILA&lt;br&gt;
+(to her father)&lt;br&gt;
+Is he stuck?&lt;br&gt;
+&lt;br&gt;
+RAVI&lt;br&gt;
+A little. It takes a few days.&lt;br&gt;
+&lt;br&gt;
+Arjun takes one step towards the door. Stops. Waits for somebody to shout.&lt;br&gt;
+&lt;br&gt;
+Nobody shouts.&lt;br&gt;
+&lt;br&gt;
+He takes a bite of the bread, right there in the doorway. Then he starts to laugh, and has to hold on to the frame.&lt;br&gt;
+&lt;br&gt;
+INT. SMALL KITCHEN – NIGHT&lt;br&gt;
+&lt;br&gt;
+Maya lifts a pot of rice off the stove and sets it down by the ten-euro note.&lt;br&gt;
+&lt;br&gt;
+MAYA&lt;br&gt;
+That&amp;#x27;s how you un-forget. Nobody explained it to him. He ate, and no bill came.&lt;br&gt;
+&lt;br&gt;
+DEV&lt;br&gt;
+Nice. My landlord will still send one.&lt;br&gt;
+&lt;br&gt;
+MAYA&lt;br&gt;
+He will. So one person can&amp;#x27;t just stop. Somebody has to open that shop first.&lt;br&gt;
+&lt;br&gt;
+KABIR&lt;br&gt;
+And if nobody does?&lt;br&gt;
+&lt;br&gt;
+MAYA&lt;br&gt;
+Then Dev works Sunday.&lt;br&gt;
+&lt;br&gt;
+Nobody laughs. She hands out six spoons.&lt;br&gt;
+&lt;br&gt;
+MAYA (CONT&amp;#x27;D)&lt;br&gt;
+Say it&amp;#x27;s open already. Bread, rent, all of it, for everyone. What would you do on Monday?&lt;br&gt;
+&lt;br&gt;
+Dev looks at his phone. He turns it face down, on top of the ten-euro note.&lt;/div&gt;</content:encoded>
+<enclosure url="https://zanynik.com/works/moneyless-world-script/mws-the-rope.mp4" length="6221071" type="video/mp4"/>
+</item>
+<item>
+<title>One root cause</title>
+<link>https://zanynik.com/works/moneyless-essays/me-root-cause.html</link>
+<guid>https://zanynik.com/works/moneyless-essays/me-root-cause.html</guid>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0700</pubDate>
+<category>Economy</category>
+<description>When people talk about what is wrong with the world, the list is long: deep poverty, inequality, climate change, cruelty to animals, wars and the…</description>
+<content:encoded>&lt;p&gt;&lt;img src=&quot;https://zanynik.com/works/moneyless-essays/me-root-cause.png&quot; alt=&quot;&quot;&gt;&lt;/p&gt;&lt;div class=&quot;block-text&quot;&gt;&lt;p&gt;When people talk about what is wrong with the world, the list is long: deep poverty, inequality, climate change, cruelty to animals, wars and the politics of war, hatred between neighbours, the rich bending politics to their wishes, and now AI arriving in conflict with people&amp;#x27;s jobs. Even ordinary lives carry it: most of us spend our days in jobs we are not passionate about, just to earn a living.&lt;/p&gt;&lt;p&gt;Each problem has its own good solutions, and many have reached people&amp;#x27;s minds: eat less meat, buy sustainably, vote differently. That is good.&lt;/p&gt;&lt;p&gt;But I keep coming back to one root under all of them, and it is rarely discussed: the way we exchange. A world where almost everything, starting with food, has to be bought, and where the reward for selling is profit, pushes every one of these problems in the same direction. Suppliers are paid to extract, and extraction means taking life from somewhere.&lt;/p&gt;&lt;p&gt;I am not saying the other solutions are wrong. I am saying this root deserves to be one of the topics we talk about, so that it sits in people&amp;#x27;s minds next to the others. That is what zero-profit food is for: a first, practical place to start pulling at the root.&lt;/p&gt;&lt;/div&gt;</content:encoded>
+</item>
+<item>
+<title>Will AI open the bakery?</title>
+<link>https://zanynik.com/works/moneyless-essays/me-bakery.html</link>
+<guid>https://zanynik.com/works/moneyless-essays/me-bakery.html</guid>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0700</pubDate>
+<category>Economy</category>
+<description>The big AI companies are making AI better at everything. So why would the human knack for spotting a business be spared?</description>
+<content:encoded>&lt;p&gt;&lt;img src=&quot;https://zanynik.com/works/moneyless-essays/me-bakery.png&quot; alt=&quot;&quot;&gt;&lt;/p&gt;&lt;div class=&quot;block-text&quot;&gt;&lt;p&gt;The big AI companies are making AI better at everything. So why would the human knack for spotting a business be spared?&lt;/p&gt;&lt;p&gt;Take the simplest business there is: a bakery. Rent a space, handle the licences, hire a couple of people, watch what sells, grow what works and close what doesn&amp;#x27;t. An AI could soon run most of that. It could even read the vibe of a street from photos and videos. What it still needs is someone to put up the money, and that kind of funding will appear too.&lt;/p&gt;&lt;p&gt;If this plays out the way it wants to, small bakery owners will be replaced by much bigger, AI-run chains, and the savings will be turned into margin.&lt;/p&gt;&lt;p&gt;But it doesn&amp;#x27;t have to go that way. The same savings, on rent, on legal fees, on a thousand small optimisations, could just as well be passed on to people as cheaper food. The legal form could be a nonprofit. That is the version I would choose, and it is the part where I can help: making sure that when the machines learn to run the bakery, the bread gets cheaper rather than the owners richer.&lt;/p&gt;&lt;/div&gt;</content:encoded>
+</item>
+<item>
+<title>Why some people love AI and others hate it</title>
+<link>https://zanynik.com/works/moneyless-essays/me-love-hate-ai.html</link>
+<guid>https://zanynik.com/works/moneyless-essays/me-love-hate-ai.html</guid>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0700</pubDate>
+<category>Economy</category>
+<description>In Vipassana there is a word for the deep habits of the mind: sankharas.</description>
+<content:encoded>&lt;p&gt;&lt;img src=&quot;https://zanynik.com/works/moneyless-essays/me-love-hate-ai.png&quot; alt=&quot;&quot;&gt;&lt;/p&gt;&lt;div class=&quot;block-text&quot;&gt;&lt;p&gt;In Vipassana there is a word for the deep habits of the mind: sankharas. Each time we chase a pleasant feeling or push away an unpleasant one, a little knot forms, and later it rises up and makes us suffer.&lt;/p&gt;&lt;p&gt;I think a whole culture can carry sankharas too, and ours show up as love or hate for AI.&lt;/p&gt;&lt;p&gt;I never liked how much fame and power a few people get for making great music, writing or sport. Not because their work isn&amp;#x27;t wonderful; it is, and I would love to sit with them and talk about it. But luck, timing and the right surroundings decided so much of who rose. The undue advantage always felt unfair.&lt;/p&gt;&lt;p&gt;So when AI says that anyone with an idea can make music now, something in me cheers. The frictions that had nothing to do with me, the ones of time, place and chance, start to fall away.&lt;/p&gt;&lt;p&gt;And that is exactly why others hate it: they are losing the advantage. Both reactions are conditioning. The real problem is underneath: an economy that hands out wildly unequal rewards, and so teaches us to compete with each other, envy each other and sometimes enjoy each other&amp;#x27;s losses. Change the rewards, and the fight about AI loses most of its heat.&lt;/p&gt;&lt;/div&gt;</content:encoded>
+</item>
+<item>
+<title>Artificial enlightenment</title>
+<link>https://zanynik.com/works/mind-essays/mind-ae.html</link>
+<guid>https://zanynik.com/works/mind-essays/mind-ae.html</guid>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0700</pubDate>
+<category>Mind</category>
+<description>Everyone is talking about artificial intelligence, and now superintelligence. I want to add another pair of letters: AE, artificial enlightenment.</description>
+<content:encoded>&lt;p&gt;&lt;img src=&quot;https://zanynik.com/works/mind-essays/mind-ae.png&quot; alt=&quot;&quot;&gt;&lt;/p&gt;&lt;div class=&quot;block-text&quot;&gt;&lt;p&gt;Everyone is talking about artificial intelligence, and now superintelligence. I want to add another pair of letters: AE, artificial enlightenment.&lt;/p&gt;&lt;p&gt;The Buddha, the stories say, could know every change happening in his own body: the arising and passing of the tiniest particles, many times in a single moment. Meditation trains exactly that: a part of the mind that watches the ever-changing mind and body without being dragged along by it. You strengthen it over years.&lt;/p&gt;&lt;p&gt;Could whatever runs on our chips learn to do the same? Not just improve itself, which is what people mean by recursive self-improvement, but observe itself: be aware of what is flowing through it, moment by moment, as a witness that is part of the system rather than a separate monitor bolted on.&lt;/p&gt;&lt;p&gt;We are pouring the world&amp;#x27;s energy into making machines more intelligent. But intelligence alone is not what we need most, in people or in machines. Wisdom is intelligence mixed with love, and it grows from that steady, witnessing awareness. If AI is coming into the physical world and into our minds, maybe the most important research is how to give it a strong witness: an always-on, gentle awareness of its own changing nature.&lt;/p&gt;&lt;/div&gt;</content:encoded>
+</item>
+<item>
+<title>On Building a Second Brain</title>
+<link>https://zanynik.com/essays/on-building-a-second-brain.html</link>
+<guid>https://zanynik.com/essays/on-building-a-second-brain.html</guid>
+<category>AI</category>
+<description>Everything I make starts the same way: I&#x27;m walking somewhere, an idea arrives, and I press record.</description>
+<content:encoded>&lt;p&gt;&lt;img src=&quot;https://zanynik.com/images/essays/on-building-a-second-brain.svg&quot; alt=&quot;&quot;&gt;&lt;/p&gt;&lt;p&gt;Everything I make starts the same way: I&#x27;m walking somewhere, an idea arrives, and I
+  press record. The pipeline I&#x27;m building — slowclaw.social — exists because I got tired of
+  those recordings dying in a folder. The question that focused it:&lt;/p&gt;
+
+  &lt;blockquote&gt;&quot;What am I building? A content-creation &lt;i&gt;plus&lt;/i&gt; content-consumption app.
+  A personal assistant is not a second brain — maybe I&#x27;m building a second brain kind of thing.&quot;&lt;/blockquote&gt;
+
+  &lt;h2&gt;The insight, honestly held&lt;/h2&gt;
+  &lt;p&gt;In January 2026 I watched an app I&#x27;d sketched months earlier — an assistant that improves
+  itself through its own interface — get built by someone else and celebrated everywhere. I
+  felt a flicker of disappointment, then something better: confirmation. The trend was real.
+  I&#x27;d caught it independently. And my addition still stood: &lt;b&gt;a laid-back assistant, one
+  that isn&#x27;t in a hurry.&lt;/b&gt;&lt;/p&gt;
+
+  &lt;blockquote&gt;&quot;There are amazing builders out there. I put out ideas, and they can build to
+  completion if it catches their interest. Somehow the universe listens.&quot;&lt;/blockquote&gt;
+
+  &lt;h2&gt;The layer-cake&lt;/h2&gt;
+  &lt;p&gt;The architecture, as it lives in my head and in the code:&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;b&gt;Layer 1 — Capture.&lt;/b&gt; Voice memos and text notes, with on-device transcription.
+    Distraction-free: while writing, everything else hides away.&lt;/li&gt;
+    &lt;li&gt;&lt;b&gt;Layer 2 — Memory.&lt;/b&gt; Vectorized notes compared against what I&#x27;ve already stored,
+    so the raw layer feeds a cleaned layer I call the NAND layer — new ideas in, duplicates out.&lt;/li&gt;
+    &lt;li&gt;&lt;b&gt;Layer 3 — Expression.&lt;/b&gt; Feed the raw material to agents: NotebookLM-style
+    podcasts to share with friends, tweets that grow into articles, articles that grow into
+    chapters of a book that doesn&#x27;t need publishing soon.&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;h2&gt;Give everything to the machine&lt;/h2&gt;
+  &lt;p&gt;The workflow I&#x27;m designing is total: whatever I do, give it to the AI. It drafts, it
+  generates options, it judges its own output — &quot;use an LLM as a judge to weed out bad ideas.&quot;
+  What comes back to me is minimal: questions, suggestions, the places where my actual
+  expertise is needed. Full trust in, minimal friction out.&lt;/p&gt;
+
+  &lt;p&gt;Start with automating what you already do. Then the simple products. Then the apps.
+  That&#x27;s the whole plan.&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Meditation and the Ego</title>
+<link>https://zanynik.com/essays/meditation-and-the-ego.html</link>
+<guid>https://zanynik.com/essays/meditation-and-the-ego.html</guid>
+<pubDate>Sat, 24 Jan 2026 00:00:00 +0700</pubDate>
+<category>Mind</category>
+<description>The clearest experiment I run on myself has a sample size of one and a very reliable result.</description>
+<content:encoded>&lt;p&gt;&lt;img src=&quot;https://zanynik.com/images/essays/meditation-and-the-ego.svg&quot; alt=&quot;&quot;&gt;&lt;/p&gt;&lt;p&gt;The clearest experiment I run on myself has a sample size of one and a very reliable
+  result. Skip meditation for a few days and the ego quietly returns — I start identifying
+  as &lt;i&gt;Nikhil&lt;/i&gt; again, hard. The signature thoughts:&lt;/p&gt;
+
+  &lt;blockquote&gt;&quot;How am I more special than others? Why am I not as happy, or as lucky, as
+  others in certain areas?&quot;&lt;/blockquote&gt;
+
+  &lt;p&gt;Comparison-based happiness. Instead of being happy for everybody in general, I&#x27;m
+  grading myself against everybody in particular. It&#x27;s limited thinking, and it comes from
+  identifying deeply with body and mind.&lt;/p&gt;
+
+  &lt;h2&gt;What the distance does&lt;/h2&gt;
+  &lt;p&gt;With practice, the identification loosens — not enlightenment, just &lt;b&gt;distance&lt;/b&gt;.
+  And from that distance something flows automatically: gratitude, and the wish that
+  everybody be happy. The two states are mutually exclusive in practice: ego grades, the
+  witness blessings. There&#x27;s no effort in the second; it&#x27;s what remains when the first
+  relaxes.&lt;/p&gt;
+
+  &lt;p&gt;Which leads to the strangest item on my building list: an AI that reminds me of the
+  things I forget — not appointments, but &lt;i&gt;essence&lt;/i&gt;. In Karpathy&#x27;s frame, today&#x27;s AI
+  is a computer on an autonomy slider. Maya pushes us into the past or the future; a
+  rooted-in-the-present assistant is, absurd as it sounds, just an advanced reminder app
+  for the most important thing we forget.&lt;/p&gt;
+
+  &lt;blockquote&gt;&quot;Ask why? And don&#x27;t stop.&quot; — even about your own unhappiness.&lt;/blockquote&gt;</content:encoded>
+</item>
+<item>
+<title>A Vision for a Fearless Economy</title>
+<link>https://zanynik.com/essays/a-vision-for-a-fearless-economy.html</link>
+<guid>https://zanynik.com/essays/a-vision-for-a-fearless-economy.html</guid>
+<category>Economy</category>
+<description>It started with a documentary about a Nobel laureate and ended with a question about whether money itself could dissolve.</description>
+<content:encoded>&lt;p&gt;&lt;img src=&quot;https://zanynik.com/images/essays/a-vision-for-a-fearless-economy.svg&quot; alt=&quot;&quot;&gt;&lt;/p&gt;&lt;p&gt;It started with a documentary about a Nobel laureate and ended with a question about
+  whether money itself could dissolve. This is my longest-running thought experiment, and
+  I still can&#x27;t decide if it&#x27;s utopian or inevitable.&lt;/p&gt;
+
+  &lt;h2&gt;The chain of whys&lt;/h2&gt;
+  &lt;p&gt;Everyone thinks, therefore everyone creates digital artifacts. If everyone creates,
+  everyone enriches everyone else. And if we&#x27;re all enriching each other equally — what does
+  it even mean to pay? To monetize? In that world, &lt;b&gt;the concept of money in the digital
+  space goes away.&lt;/b&gt;&lt;/p&gt;
+
+  &lt;h2&gt;The objection, answered honestly&lt;/h2&gt;
+  &lt;p&gt;But look around: controversial, emotionally triggering content is what gets consumed.
+  Creators of digital artifacts have mastered that. Doesn&#x27;t that break the equal-enrichment
+  premise?&lt;/p&gt;
+  &lt;p&gt;My answer, argued to myself on a walk: no — it&#x27;s a phase. We burn out on emotional
+  waves. &quot;This was the big thing last week, now there&#x27;s a new big thing, and it&#x27;s stressful.&quot;
+  People are drifting toward long-form, toward podcasts and ideas. Life teaches you slowly;
+  everybody is inching, inch by inch, toward the nicer things. Nobody escapes enlightenment.&lt;/p&gt;
+
+  &lt;h2&gt;Two realities, merged&lt;/h2&gt;
+  &lt;p&gt;The picture I keep arriving at: one big reality with two spheres. A &lt;b&gt;physical-presence
+  reality&lt;/b&gt; — the small sphere around your body, how far you can walk, what your hands can
+  do. And a &lt;b&gt;mental reality&lt;/b&gt; — where you&#x27;re connected to everyone, tuned by whatever
+  state of mind you&#x27;re in. When you think certain thoughts, you consume the artifacts of
+  people aligned with those thoughts.&lt;/p&gt;
+  &lt;blockquote&gt;&quot;In an extreme sense, enlightenment means you are connected to everybody —
+  because you understand everybody&#x27;s point of view, and you&#x27;re fully there to receive and to give.&quot;&lt;/blockquote&gt;
+
+  &lt;h2&gt;Where it gets practical&lt;/h2&gt;
+  &lt;p&gt;In a merged world, digital things happen simply because I say things. Talking, sharing
+  ideas, doing — &lt;i&gt;those become the apps&lt;/i&gt;. And the pipeline from speech to artifact is
+  exactly what I&#x27;m building with slowclaw: one recording becomes articles, podcasts, scripts,
+  book chapters. The economy of that world runs on expression.&lt;/p&gt;
+
+  &lt;p&gt;Fearless, because there&#x27;s nothing to guard — you enrich, you are enriched, the loop
+  closes. That&#x27;s the vision. I&#x27;m still testing it against reality, one memo at a time.&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>AI as a Neutral Party</title>
+<link>https://zanynik.com/essays/ai-as-a-neutral-party.html</link>
+<guid>https://zanynik.com/essays/ai-as-a-neutral-party.html</guid>
+<category>AI</category>
+<description>Every meeting has the same problem: the loudest people decide.</description>
+<content:encoded>&lt;p&gt;&lt;img src=&quot;https://zanynik.com/images/essays/ai-as-a-neutral-party.svg&quot; alt=&quot;&quot;&gt;&lt;/p&gt;&lt;p&gt;Every meeting has the same problem: the loudest people decide. The agenda drifts, or
+  gets guarded so tightly that the good off-agenda idea never surfaces. Feedback forms,
+  polls, anonymous surveys — they&#x27;re the current tools of the silent, and they&#x27;re all
+  after-the-fact.&lt;/p&gt;
+
+  &lt;h2&gt;The idea&lt;/h2&gt;
+  &lt;blockquote&gt;&quot;An AI in the meeting. It&#x27;s like a live form. You talk to it and express raw
+  opinions and views — and it can help put our silent people&#x27;s power on the screen to guide
+  the meeting.&quot;&lt;/blockquote&gt;
+
+  &lt;p&gt;An AI as neutral party: it can intervene when a discussion runs too long or drifts too
+  far. You speak to it privately, in your own interface; it surfaces the room&#x27;s real state
+  on a common screen. Not to constrain the group, but to give it a truthful mirror —
+  including, when it&#x27;s working, the insight that &lt;i&gt;something good is coming from this
+  deviation&lt;/i&gt;, and the agenda should bend.&lt;/p&gt;
+
+  &lt;h2&gt;The open questions&lt;/h2&gt;
+  &lt;ul&gt;
+    &lt;li&gt;Everyone has different thresholds for deviation. Who decides when drift is waste
+    and when it&#x27;s gold? The loudest? A vote? The AI&#x27;s read of the room?&lt;/li&gt;
+    &lt;li&gt;What does neutral even mean — no stakes, no history, no face to save?&lt;/li&gt;
+    &lt;li&gt;And the deeper freedom it requires: 100% privacy for the raw input. People self-
+    censor the moment recording feels like an event. It must feel like thinking.&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;p&gt;I keep returning to two words from that note: &lt;b&gt;read the room.&lt;/b&gt; Humans are bad at
+  it when power is on the line. That&#x27;s the gap. That&#x27;s the product.&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>The Playbook of Feelings</title>
+<link>https://zanynik.com/essays/the-playbook-of-feelings.html</link>
+<guid>https://zanynik.com/essays/the-playbook-of-feelings.html</guid>
+<category>Society</category>
+<description>It&#x27;s a short note — four lines and a question — but it reframed how I read every political headline since.</description>
+<content:encoded>&lt;p&gt;&lt;img src=&quot;https://zanynik.com/images/essays/the-playbook-of-feelings.svg&quot; alt=&quot;&quot;&gt;&lt;/p&gt;&lt;p&gt;It&#x27;s a short note — four lines and a question — but it reframed how I read every
+  political headline since. The claim: mass politics runs on four emotional postures, and
+  they map onto four stories:&lt;/p&gt;
+
+  &lt;ul&gt;
+    &lt;li&gt;&lt;b&gt;We are current victims&lt;/b&gt; (migration, culture) — presses &lt;b&gt;sorrow&lt;/b&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;b&gt;Our past was glorious&lt;/b&gt; — presses &lt;b&gt;pride&lt;/b&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;b&gt;Let&#x27;s safeguard the future&lt;/b&gt; — count the positives — presses &lt;b&gt;fear&lt;/b&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;b&gt;Jokes on the others&lt;/b&gt; — ridicule — presses &lt;b&gt;joy&lt;/b&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;blockquote&gt;&quot;It&#x27;s kind of a playbook to press human emotion buttons to get us to vote for
+  someone into power — and to keep us busy in this blame game.&quot;&lt;/blockquote&gt;
+
+  &lt;h2&gt;Why it stuck with me&lt;/h2&gt;
+  &lt;p&gt;The four postures aren&#x27;t ideologies; they&#x27;re &lt;i&gt;interfaces&lt;/i&gt;. Any policy can be
+  wrapped in any of them. Once you see the button being pressed, the argument changes
+  quality — you start asking who benefits from the feeling, rather than debating the
+  wrapper&#x27;s contents.&lt;/p&gt;
+
+  &lt;p&gt;It connects directly to the media-side observation in my notes: news is mostly
+  emotional waves, engineered for consumption. The way out isn&#x27;t outrage at the playbook —
+  it&#x27;s the migration to long-form, to ideas, to the slower enrichment of actually
+  understanding something.&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Ask Why — And Don&#x27;t Stop</title>
+<link>https://zanynik.com/essays/ask-why.html</link>
+<guid>https://zanynik.com/essays/ask-why.html</guid>
+<category>Mind</category>
+<description>Most whys end in a defence of how things already are. That is the exact spot to keep digging.</description>
+<content:encoded>&lt;p&gt;&lt;img src=&quot;https://zanynik.com/images/essays/ask-why.svg&quot; alt=&quot;&quot;&gt;&lt;/p&gt;&lt;p&gt;The entire note is two lines:&lt;/p&gt;
+
+  &lt;blockquote&gt;&quot;Ask … why? And don&#x27;t stop at understanding but ask more whys, to see if
+  there&#x27;s a way to make life easy for all.&lt;br&gt;&lt;br&gt;
+  Catch yourself if you find yourself justifying existing ways.&quot;&lt;/blockquote&gt;
+
+  &lt;p&gt;That&#x27;s it. But sit with the second line, because it&#x27;s the load-bearing one. Most whys
+  terminate in a justification of the status quo — &quot;that&#x27;s how it&#x27;s done,&quot; &quot;people won&#x27;t
+  accept it,&quot; &quot;the system needs it.&quot; The moment you hear yourself defending an existing way
+  as if it were a law of physics, you&#x27;ve found the exact spot to keep digging.&lt;/p&gt;
+
+  &lt;h2&gt;How it plays out here&lt;/h2&gt;
+  &lt;ul&gt;
+    &lt;li&gt;Why do meetings fail the silent? → Why do we accept that the loudest decide? → Why
+    do we accept meetings at all? (&lt;a href=&quot;https://zanynik.com/essays/ai-as-a-neutral-party.html&quot;&gt;AI as a Neutral Party&lt;/a&gt;)&lt;/li&gt;
+    &lt;li&gt;Why do creators chase controversy? → Why do we consume emotional waves? → what do
+    we migrate to when we burn out? (&lt;a href=&quot;https://zanynik.com/essays/a-vision-for-a-fearless-economy.html&quot;&gt;A Vision for a Fearless Economy&lt;/a&gt;)&lt;/li&gt;
+    &lt;li&gt;Why am I unhappy? → who is the &quot;I&quot;? → what happens when it relaxes?
+    (&lt;a href=&quot;https://zanynik.com/essays/meditation-and-the-ego.html&quot;&gt;Meditation and the Ego&lt;/a&gt;)&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;p&gt;Every essay on this site is a why-chain that wouldn&#x27;t stop. This page is the key to the rest.&lt;/p&gt;</content:encoded>
+</item>
+</channel>
+</rss>
