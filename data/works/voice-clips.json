@@ -1,0 +1,20 @@
+{
+  "id": "voice-clips",
+  "title": "Voice clips",
+  "kind": "video",
+  "topic": "Economy",
+  "summary": "Short passages in my own voice, with the words on screen.",
+  "blocks": [
+    {
+      "id": "vc-without-money",
+      "position": 10,
+      "title": "What would you do without money?",
+      "body": "Would you do the same thing if there was no concept of money?\n\nI think the possibilities are infinite. But we are all bound by the concept of money.\n\nIdentify an illusion that is limiting you and then break free.",
+      "caption": "",
+      "published": "2026-12-25",
+      "image": "vc-without-money.jpg",
+      "video": "vc-without-money.mp4",
+      "poster": "vc-without-money-poster.jpg"
+    }
+  ]
+}
