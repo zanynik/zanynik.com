@@ -13,6 +13,15 @@
       "caption": "Quote card: a small figure sits in meditation at the centre of a computer chip, glowing, while the circuits run around it.",
       "image": "mind-ae.png",
       "published": "2026-12-24"
+    },
+    {
+      "id": "mind-expression",
+      "position": 50,
+      "title": "Expression is the practice",
+      "body": "Before I put on my earphones this morning, my head was full of thoughts, rich ones, half in another language, half in no language at all. As soon as I started speaking English into the microphone, half of them were gone.\n\nThat is fine. That is the practice. Journaling is learning to bring out what is inside, in whatever form it comes, without caring how it sounds.\n\nIt matters more now than ever. People have always expressed themselves: in painting, in singing, in writing, and lately in code. Each needed years of skill. Now, if you can hum the tune of a feeling, AI can help it become a song. If you can scribble a picture, it can become an illustration. If you can say an idea clearly, it can become an app.\n\nThe hard part is no longer the craft. It is the expression: noticing what you feel, in the cracks of the mind, and putting it outside yourself. Hard work and practice still take you far. But the playing field is levelling, and the people who will make the most are the ones who practise saying what they mean.",
+      "caption": "Quote card: a tangled thread of thought leaves a head through the mouth and becomes a song, a picture and an app.",
+      "image": "mind-expression.png",
+      "published": "2026-12-25"
     }
   ]
 }
