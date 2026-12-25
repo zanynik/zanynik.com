@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Empty Pockets · zanynik</title>
+<meta name="description" content="A small island adventure in the browser. The less you carry, the higher you jump. Dinner is at the top of the mountain.">
+<link rel="canonical" href="https://zanynik.com/play/empty-pockets/">
+<meta property="og:title" content="Empty Pockets">
+<meta property="og:description" content="A small island adventure. The less you carry, the higher you jump.">
+<meta property="og:image" content="https://zanynik.com/play/empty-pockets/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#4bb3d4">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='40' fill='%23ffd166'/><circle cx='50' cy='50' r='27' fill='none' stroke='%23c8553d' stroke-width='7'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Grandstander:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="game.css">
+</head>
+<body class="title">
+<canvas id="view"></canvas>
+
+<div id="hud" aria-live="off">
+  <button id="guests" title="Who's coming tonight (Tab)"><b>0</b> of 10 coming<span class="wide"> to dinner</span></button>
+  <span id="lanterns"><i></i><b>0</b>/20</span>
+  <span id="coins"><i></i><b>20</b></span>
+  <button id="mute" aria-label="Sound"></button>
+</div>
+<div id="timer" hidden></div>
+<div id="toast" role="status"></div>
+<button id="act" hidden></button>
+
+<div id="talk" hidden><p class="who"></p><p class="line"></p><div class="choices"></div><span class="more"></span></div>
+
+<div id="stick"><i></i></div>
+<div id="pads">
+  <button id="b-bike" hidden>Bike</button>
+  <button id="b-throw">Throw</button>
+  <button id="b-jump">Jump</button>
+</div>
+
+<section id="list" hidden><div>
+  <h2>Dinner tonight</h2>
+  <p>On top of the mountain. Everyone's invited, some just don't know it yet.</p>
+  <ul></ul>
+  <button class="big" id="close-list">Back to the island</button>
+</div></section>
+
+<section id="start"><div>
+  <h1>Empty Pockets</h1>
+  <p>You've just landed with 20 coins. Nobody here knows what they're for, and they're terribly heavy.</p>
+  <button class="big" id="go" disabled>Loading the island…</button>
+  <button class="plain" id="fresh" hidden>Start over</button>
+  <p class="keys desk">Move <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> · Jump <kbd>Space</kbd> · Throw <kbd>F</kbd> · Talk <kbd>E</kbd> · Look: drag</p>
+  <p class="keys touch">Left thumb walks. Right thumb looks around.</p>
+</div></section>
+
+<section id="end" hidden><div>
+  <p class="line"></p>
+  <ul></ul>
+  <button class="big" id="stay">Keep wandering</button>
+  <p class="from">The island comes from <a href="../../works/moneyless-world-script.html">The Moneyless World</a>, a film being written scene by scene. <a href="../../play.html">Back to zanynik.com</a></p>
+</div></section>
+
+<noscript>This game needs JavaScript.</noscript>
+<script type="module" src="game.js"></script>
+</body>
+</html>

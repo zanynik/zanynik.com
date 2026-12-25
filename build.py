@@ -2,7 +2,7 @@
 
     python3 build.py
 
-Writes index.html, writing.html, videos.html (once there is a video), projects.html, ideas.html,
+Writes index.html, writing.html, videos.html (once there is a video), play.html, projects.html, ideas.html,
 essays/*.html, works/, feed.xml, sitemap.xml, robots.txt and the redirect pages, which GitHub Pages
 serves as they are. Pages of pieces that are no longer in the sources are deleted.
 
@@ -11,6 +11,7 @@ serves as they are. Pages of pieces that are no longer in the sources are delete
 - data/ideas.json     public ideas, exported from the idea atlas.
 - data/journal.json   public history entries for those ideas.
 - data/projects.json  which ideas the Projects page shows, in which group, and one line on each.
+- data/games.json     the games on the Play page. Each game is a folder of its own in play/.
 - data/works/*.json   published works (a script, an essay…): the blocks approved in slowclaw's Feed.
                       Pictures and films sit in works/<work id>/. Written by the works agent.
 
@@ -58,7 +59,7 @@ def month(ms):
 
 def page(path, title, desc, body, section=""):
     up = "../" * path.count("/")
-    tabs = [("writing.html", "Writing"), ("ideas.html", "Ideas"), ("projects.html", "Projects"), ("index.html#about", "About")]
+    tabs = [("writing.html", "Writing"), ("ideas.html", "Ideas"), ("play.html", "Play"), ("projects.html", "Projects"), ("index.html#about", "About")]
     if HAS_VIDEOS:
         tabs.insert(1, ("videos.html", "Videos"))
     nav = "".join(
@@ -245,6 +246,11 @@ def home(ideas, by_id, all_pieces):
 </section>
 {f'<section><div class="top"><h2>Videos</h2><a href="videos.html">All videos →</a></div><div class="cards">{"".join(card(p) for p in films)}</div></section>' if films else ""}
 <section>
+<div class="top"><h2>Play</h2><a href="play.html">All games →</a></div>
+{game_card(games()[0])}
+</section>
+
+<section>
 <div class="sky"><div>
 <h2>{len(ideas)} ideas, one map</h2>
 <p>Every star is an idea of mine, from first spark to done, parked or dead end. Tap one to see its path so far.</p>
@@ -319,6 +325,29 @@ def projects_page(by_id):
 {groups}
 """
     return page("projects.html", "Projects · zanynik", "Apps, tools and experiments by Nikhil (zanynik), with their code.", body)
+
+
+def games():
+    return json.loads((ROOT / "data/games.json").read_text())
+
+
+def game_card(g):
+    """The picture and the button both open the game."""
+    source = g.get("from")
+    return f"""<article class="game">
+<a class="pic" href="{e(g['path'])}" aria-label="Play {e(g['title'])}"><img src="{e(g['cover'])}" alt=""></a>
+<div><h2>{e(g['title'])}</h2><p>{e(g['summary'])}</p><p class="small">{e(g['note'])}{f' It grew out of <a href="{e(source["url"])}">{e(source["title"])}</a>.' if source else ""}</p>
+<a class="go" href="{e(g['path'])}">Play</a></div>
+</article>"""
+
+
+def play_page(all_games):
+    body = f"""<section class="head">
+<h1>Play</h1>
+<p class="lede">Games that grow out of the ideas on this site.</p>
+</section>
+{"".join(game_card(g) for g in all_games)}"""
+    return page("play.html", "Play · zanynik", "Browser games by Nikhil (zanynik), made from the ideas on this site.", body)
 
 
 def idea_card(i):
@@ -542,6 +571,7 @@ def main():
     out = {
         "index.html": home(ideas, by_id, found),
         "writing.html": writing_page(found, wk),
+        "play.html": play_page(games()),
         "projects.html": projects_page(by_id),
         "ideas.html": ideas_page(ideas, by_id),
     }
@@ -554,7 +584,7 @@ def main():
         for b in w["blocks"]:
             out[f"works/{w['id']}/{b['id']}.html"] = block_page(w, b, found)
     pages = len(out)
-    out["sitemap.xml"] = sitemap(list(out), found)
+    out["sitemap.xml"] = sitemap(list(out) + [g["path"] for g in games()], found)
     out["feed.xml"] = feed(found)
     out["robots.txt"] = f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n"
     for old, new in [("about.html", "index.html#about"), ("now.html", "projects.html"), ("archive.html", "writing.html")]:
