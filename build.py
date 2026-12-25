@@ -3,8 +3,8 @@
     python3 build.py
 
 Writes index.html, writing.html, videos.html (once there is a video), projects.html, ideas.html,
-essays/*.html, works/ and the redirect pages at the repository root, which GitHub Pages serves as
-they are.
+essays/*.html, works/, feed.xml, sitemap.xml, robots.txt and the redirect pages, which GitHub Pages
+serves as they are. Pages of pieces that are no longer in the sources are deleted.
 
 - src/essays/*.html   essay bodies; the first lines hold tag, topic, date, title and meta.
 - images/essays/      a picture for each essay, with the same name as the essay.
@@ -14,8 +14,8 @@ they are.
 - data/works/*.json   published works (a script, an essay…): the blocks approved in slowclaw's Feed.
                       Pictures and films sit in works/<work id>/. Written by the works agent.
 
-The home page and the Writing and Videos pages fill themselves from src/essays and data/works,
-newest first, so publishing something needs no layout work.
+The home, Writing and Videos pages, the feed and the sitemap fill themselves from src/essays and
+data/works, newest first, so publishing something needs no layout work.
 """
 import datetime
 import hashlib
@@ -24,6 +24,7 @@ import json
 import math
 import pathlib
 import re
+import urllib.parse
 
 ROOT = pathlib.Path(__file__).parent
 SITE = "https://zanynik.com"
@@ -47,6 +48,10 @@ HAS_VIDEOS = False  # set in main(): the Videos tab appears with the first publi
 e = html.escape
 
 
+def address(path):
+    return f"{SITE}/{'' if path == 'index.html' else path}"
+
+
 def month(ms):
     return datetime.datetime.fromtimestamp(ms / 1000, datetime.timezone.utc).strftime("%b %Y")
 
@@ -67,6 +72,8 @@ def page(path, title, desc, body, section=""):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
+<link rel="canonical" href="{e(address(path))}">
+<link rel="alternate" type="application/rss+xml" title="zanynik" href="{up}feed.xml">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='22' fill='%23ff5b4a'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -82,6 +89,7 @@ def page(path, title, desc, body, section=""):
 <a href="https://github.com/zanynik">GitHub</a>
 <a href="https://zanynik.github.io/book/">The book</a>
 <a href="https://slowclaw.social">slowclaw.social</a>
+<a href="{up}feed.xml">RSS feed</a>
 <a href="https://github.com/zanynik/zanynik.com">Source of this site</a>
 </div></footer>
 </body>
@@ -143,7 +151,7 @@ def sky(ideas):
         f'<text x="{pos[hub["id"]][0]:.0f}" y="{pos[hub["id"]][1] + 34:.0f}" text-anchor="middle">{e(hub["title"])}</text>'
         for hub in hubs
     )
-    return f'<svg class="stars" viewBox="0 0 {w} {h}" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A star map of my ideas"><g class="ties">{"".join(lines)}</g>{"".join(stars)}{labels}</svg>'
+    return f'<svg class="stars" viewBox="0 0 {w} {h}" preserveAspectRatio="xMidYMid slice" role="group" aria-label="A star map of my ideas"><g class="ties">{"".join(lines)}</g>{"".join(stars)}{labels}</svg>'
 
 
 def excerpt(text, limit=150):
@@ -168,6 +176,7 @@ def pieces(ess, wk):
             "when": x["meta"].split("·")[0].strip(), "sort": x.get("date", ""),
             "excerpt": x.get("summary") or excerpt(re.search(r"<p>(.*?)</p>", x["body"], re.S).group(1)),
             "image": pic if (ROOT / pic).exists() else "", "video": "", "article": True, "order": 0,
+            "content": x["body"],
         })
     for w in wk:
         for b in w["blocks"]:
@@ -179,8 +188,11 @@ def pieces(ess, wk):
                 "topic": w.get("topic") or TOPICS.get(w["id"]) or ("Stories" if script else "Notes"),
                 "when": datetime.date.fromisoformat(b["published"]).strftime("%-d %b %Y"), "sort": b["published"],
                 "excerpt": b.get("caption", "") if script else excerpt(b.get("body", "")),
-                "image": f"works/{w['id']}/{image}" if image else "", "video": video, "article": not (script and video),
+                "image": f"works/{w['id']}/{image}" if image else "",
+                "video": f"works/{w['id']}/{video}" if video else "", "article": not (script and video),
                 "order": -b.get("position", 0),
+                # feed readers have no style for scripts, so their line breaks go in the text
+                "content": block_text(w, b).replace("\n", "<br>\n") if script else block_text(w, b),
             })
     return sorted(out, key=lambda p: (p["sort"], p["order"]), reverse=True)
 
@@ -220,7 +232,7 @@ def home(ideas, by_id, all_pieces):
     counts = {s: sum(1 for i in ideas if i["status"] == s) for s in STATUS}
     first, rest = all_pieces[0], all_pieces[1:4]
     featured = [r for _, rows in projects(by_id) for r in rows if r[1].get("home")]
-    films = [p for p in all_pieces if p["video"]][:3]
+    films = [p for p in all_pieces[4:] if p["video"]][:3]  # the ones Latest doesn't show already
     body = f"""
 <section class="hello">
 <h1>I'm Nikhil. I ask why, and then I build.</h1>
@@ -309,7 +321,7 @@ def projects_page(by_id):
     return page("projects.html", "Projects · zanynik", "Apps, tools and experiments by Nikhil (zanynik), with their code.", body)
 
 
-def idea_card(i, kids_of):
+def idea_card(i):
     st, col = STATUS.get(i["status"], STATUS["spark"])
     links = "".join(f'<a href="{e(l["url"])}">{e(l.get("label") or "Link")} ↗</a>' for l in (i.get("links") or []) if l["url"].startswith("https://"))
     path = "".join(
@@ -339,12 +351,12 @@ def ideas_page(ideas, by_id):
         groups.setdefault(i.get("kind") or "Other", []).append(i)
     legend = "".join(f'<span><i class="dot" style="background:{c}"></i>{l}</span>' for l, c in STATUS.values())
     hub_html = "".join(
-        f"""<section class="hub"><div class="hubtop">{idea_card(h, kids)}</div>
-<div class="grid">{"".join(idea_card(k, kids) for k in sorted(kids[h["id"]], key=rank))}</div></section>"""
+        f"""<section class="hub"><div class="hubtop">{idea_card(h)}</div>
+<div class="grid">{"".join(idea_card(k) for k in sorted(kids[h["id"]], key=rank))}</div></section>"""
         for h in hubs
     )
     group_html = "".join(
-        f'<section class="group"><h2>{e(k)}</h2><div class="grid">{"".join(idea_card(i, kids) for i in sorted(v, key=rank))}</div></section>'
+        f'<section class="group"><h2>{e(k)}</h2><div class="grid">{"".join(idea_card(i) for i in sorted(v, key=rank))}</div></section>'
         for k, v in sorted(groups.items(), key=lambda kv: -len(kv[1]))
     )
     updated = max(i["updated"] for i in ideas)
@@ -453,14 +465,67 @@ def work_page(w):
 {block_media(b, w["id"] + "/")}
 {block_text(w, b)}
 </section>""" for b in w["blocks"])
+    tab, label = ("writing.html", "Writing") if any(not b["video"] for b in w["blocks"]) else ("videos.html", "Videos")
     body = f"""<article class="essay work">
-<a class="back" href="../writing.html">← Writing</a>
+<a class="back" href="../{tab}">← {label}</a>
 <p class="kind">Collection</p>
 <h1>{e(w.get('title', ''))}</h1>
 <p class="meta">{e(w.get('summary', ''))}</p>
 {blocks}
 </article>"""
-    return page("works/" + w["id"] + ".html", f"{w.get('title', '')} · zanynik", w.get("summary", "") or w.get("title", ""), body, "writing.html")
+    return page("works/" + w["id"] + ".html", f"{w.get('title', '')} · zanynik", w.get("summary", "") or w.get("title", ""), body, tab)
+
+
+def full_date(p):
+    """The day a piece came out, when it is known to the day."""
+    return p["sort"] if re.fullmatch(r"\d{4}-\d\d-\d\d", p["sort"]) else ""
+
+
+def feed(all_pieces):
+    """RSS 2.0 with the full text, so pieces can be read in a feed reader."""
+    def absolute(p):
+        base = address(p["url"])
+        return re.sub(r'(href|src)="([^"]*)"', lambda m: f'{m[1]}="{e(urllib.parse.urljoin(base, html.unescape(m[2])))}"', p["content"])
+
+    # Days are the author's, in Bangkok: midnight UTC could still lie ahead when a piece comes out.
+    stamp = lambda day: datetime.date.fromisoformat(day).strftime("%a, %d %b %Y") + " 00:00:00 +0700"
+    items = []
+    for p in all_pieces:
+        lead = ""
+        if p["video"]:
+            lead = f'<p><a href="{e(address(p["url"]))}">Watch the film</a></p>'
+        elif p["image"]:
+            lead = f'<p><img src="{e(address(p["image"]))}" alt=""></p>'
+        film = f'\n<enclosure url="{e(address(p["video"]))}" length="{(ROOT / p["video"]).stat().st_size}" type="video/mp4"/>' if p["video"] and (ROOT / p["video"]).exists() else ""
+        date = f"\n<pubDate>{stamp(full_date(p))}</pubDate>" if full_date(p) else ""
+        items.append(f"""<item>
+<title>{e(p['title'])}</title>
+<link>{e(address(p['url']))}</link>
+<guid>{e(address(p['url']))}</guid>{date}
+<category>{e(p['topic'])}</category>
+<description>{e(p['excerpt'])}</description>
+<content:encoded>{e(lead + absolute(p))}</content:encoded>{film}
+</item>""")
+    newest = max((full_date(p) for p in all_pieces), default="")
+    text = f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>zanynik</title>
+<link>{SITE}/</link>
+<description>Essays and short films by Nikhil (zanynik) on economy, AI, mind and society.</description>
+<language>en</language>
+<atom:link href="{SITE}/feed.xml" rel="self" type="application/rss+xml"/>{f"{chr(10)}<lastBuildDate>{stamp(newest)}</lastBuildDate>" if newest else ""}
+{chr(10).join(items)}
+</channel>
+</rss>
+"""
+    return re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", text)  # not allowed in XML
+
+
+def sitemap(paths, all_pieces):
+    dates = {p["url"]: full_date(p) for p in all_pieces}
+    urls = "".join(f"<url><loc>{e(address(path))}</loc>{f'<lastmod>{dates[path]}</lastmod>' if dates.get(path) else ''}</url>\n" for path in paths)
+    return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n'
 
 
 def redirect(to):
@@ -479,9 +544,6 @@ def main():
         "writing.html": writing_page(found, wk),
         "projects.html": projects_page(by_id),
         "ideas.html": ideas_page(ideas, by_id),
-        "about.html": redirect("index.html#about"),
-        "now.html": redirect("projects.html"),
-        "archive.html": redirect("writing.html"),
     }
     if films:
         out["videos.html"] = videos_page(films)
@@ -491,10 +553,20 @@ def main():
         out[f"works/{w['id']}.html"] = work_page(w)
         for b in w["blocks"]:
             out[f"works/{w['id']}/{b['id']}.html"] = block_page(w, b, found)
+    pages = len(out)
+    out["sitemap.xml"] = sitemap(list(out), found)
+    out["feed.xml"] = feed(found)
+    out["robots.txt"] = f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n"
+    for old, new in [("about.html", "index.html#about"), ("now.html", "projects.html"), ("archive.html", "writing.html")]:
+        out[old] = redirect(new)
+    # A piece that was taken out of the sources must not stay online.
+    for f in [ROOT / "videos.html", *(ROOT / "essays").glob("*.html"), *(ROOT / "works").rglob("*.html")]:
+        if f.relative_to(ROOT).as_posix() not in out:
+            f.unlink(missing_ok=True)
     for path, text in out.items():
         (ROOT / path).parent.mkdir(parents=True, exist_ok=True)
         (ROOT / path).write_text(text)
-    print(f"built: {len(out)} pages, {len(ideas)} ideas, {len(found)} pieces, {len(films)} of them videos")
+    print(f"built: {pages} pages, {len(ideas)} ideas, {len(found)} pieces, {len(films)} of them videos")
 
 
 if __name__ == "__main__":

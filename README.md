@@ -10,12 +10,14 @@ working on, and my writing.
 - `videos.html`: every film. The page and its tab appear with the first published one.
 - `ideas.html`: every public idea from my idea atlas, with where it stands and its path so far.
 - `projects.html`: what I've built, with links to the code.
+- `feed.xml`: RSS feed with the full text of every piece. `sitemap.xml` and `robots.txt`: for search engines.
 - `about.html`, `now.html`, `archive.html`: forward to the new pages.
 
 ## Editing
 
 Everything above is generated. Edit the sources and run `python3 build.py` (standard library only).
-The home, Writing and Videos pages pick up new pieces by themselves.
+The home, Writing and Videos pages, the feed and the sitemap pick up new pieces by themselves, and
+the page of a piece removed from the sources is deleted.
 
 - `src/essays/*.html`: essay bodies; the first lines hold tag, topic, date (for sorting), title,
   meta and, if the opening doesn't work as a teaser, summary.
