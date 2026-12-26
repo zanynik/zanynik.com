@@ -13,6 +13,15 @@
       "caption": "Quote card: a layer cake of energy, chips and models with a robot on top, its shadow falling over bare trees.",
       "image": "ai-energy.png",
       "published": "2026-12-25"
+    },
+    {
+      "id": "ai-how-much-know",
+      "position": 60,
+      "title": "How much should I still know?",
+      "body": "The other day someone who knows their craft from the ground up took me through the basics: what to store, how, and why. It was good. And the whole time I had one thought: the AI already knows this. When I built something similar with its help, it did most of these basic things by itself.\n\nSo how much should I still know?\n\nMy memory is not made for details. I cannot hold too many of them, so I would rather spend it on the things I care about. For everything else I have another way of working. When a problem comes up, I dig into it and learn everything about it, for an hour, a day, a month if it goes deep enough. An AI has a context window that it fills for the task at hand. So do I.\n\nThe old school has a good answer to this: debugging. One day something will break, and then you need to know. Fair. But when that day comes, will I find the fault myself, or will I ask the AI? Honestly, I will probably ask.\n\nStill, I notice what I lean on when I do. I don't read all the code. But I know what the result should mean, and I know enough simple maths to see whether a number makes sense. Only then do I put my stamp on it.\n\nWhenever I want to know something, I can. That is true, and it is wonderful. But first something has to make me want to. I have to feel that a thing is off before I can ask about it.\n\nMaybe that is the part of the basics to keep. Not how everything is done, but enough to notice when it is done wrong.\n\nHow much is that? I don't know yet.",
+      "caption": "A wall of tiles that all carry a green tick, and a magnifying glass over the one that sits crooked.",
+      "image": "ai-how-much-know.png",
+      "published": "2026-12-26"
     }
   ]
 }
