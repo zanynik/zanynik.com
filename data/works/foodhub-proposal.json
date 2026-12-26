@@ -1,0 +1,27 @@
+{
+  "id": "foodhub-proposal",
+  "title": "Three changes for FoodHub: a proposal",
+  "kind": "email",
+  "topic": "Economy",
+  "summary": "A letter to the FoodHub Munich community: open the doors, make volunteering a choice, and give profits back.",
+  "blocks": [
+    {
+      "id": "fh-start-small",
+      "position": 47,
+      "title": "It can start small",
+      "body": "Three changes at once is a lot to ask. So let me say how I would begin myself.\n\nI watched a documentary about the people who built AlphaFold, the program that worked out the shapes of 200 million proteins. They did not begin with proteins. They began with small old computer games, then harder games, and only later a real problem. The goal was enormous. The first step was not.\n\nMy goal is also enormous, and I may not see it in my lifetime: a world that runs on trust instead of fear, without money. My small old game is a pop-up grocery store. Open to anyone, and whatever profit is left goes back to the people who shopped.\n\nIt would not prove everything. But it would show things that no letter can. Do people bring the receipt back? Do they ask why? Does anyone stay to help?\n\nThere is a quieter reason, too. It is easy to talk about \"the system\" as if it were somebody else. I think we ourselves are the system, and it changes when we change. So I am not asking all of you to do this. I want to start one store to change myself: to let go of the greed for more and more money, at the very least where food is concerned.\n\nAnd if it makes a loss, we look at it calmly and carry on. That is what I take from meditation: not to cling to the gain, and not to run from the loss.\n\nI am looking for people who would like to try this. I hope some of them are already at FoodHub.",
+      "caption": "Storyboard card: a small pop-up stall, open to anyone, a shopper with a receipt, and a long dotted path to far mountains.",
+      "image": "fh-start-small.png",
+      "published": "2026-12-26"
+    },
+    {
+      "id": "fh-boards",
+      "position": 50,
+      "title": "What a zero-profit store does when demand spikes",
+      "body": "One small scene shows how different this could feel.\n\nWhen a product is suddenly in high demand, an ordinary supermarket raises the price. A store that refuses to profit cannot do that. So what does it do? It puts up a board: \"Please take one per person.\" \"Two bottles each, so there is enough for everyone.\"\n\nThat board is a new kind of price. It does not ask how much you can pay; it asks you to think of the next person. A system built on self-interest gets, in one small place, a request to be mindful of others. That is the change I hope FoodHub can lead in Munich.\n\nThank you for reading. I would love to discuss these proposals with you.",
+      "caption": "Storyboard card: a half-empty shelf with a sign asking for two each, and a shopper taking just one.",
+      "image": "fh-boards.png",
+      "published": "2026-12-26"
+    }
+  ]
+}
