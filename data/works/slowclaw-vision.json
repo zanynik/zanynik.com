@@ -1,0 +1,18 @@
+{
+  "id": "slowclaw-vision",
+  "title": "slowclaw: what it is for",
+  "kind": "document",
+  "summary": "The purpose of a journaling app, and the design notes behind it.",
+  "topic": "Building",
+  "blocks": [
+    {
+      "id": "sc-purpose",
+      "position": 10,
+      "title": "What slowclaw is for",
+      "body": "Journaling, for me, is a kind of meditation: going over my own thinking, out loud, to myself, before anyone else. I journal in the morning and the evening, and those journals capture what I feel about my life and the world.\n\nThe insight behind slowclaw is that these journals can help me, and others too. Help me by guiding the rest of my day: noticing when I drift from what I care about, and gently bringing me back. The north star I choose for it comes from Vipassana and Vedanta: freedom, liberation, seeing reality as it is. It is my app, so it can favour the philosophy I live by.\n\nHelp others by turning the journals into things: a passage, a scene, an essay, an app, sent out into the world when I approve it. The journals are the raw gold. Everything else, the models, the harness, the skills, is built on top of them.\n\nSo the app's job is simple to say: take long journals, break them into concrete blocks of ideas, and let each block be built, researched, or start some other work.",
+      "caption": "A voice at sunrise breaks into blocks, and each block becomes a thing.",
+      "image": "sc-purpose.png",
+      "published": "2026-12-27"
+    }
+  ]
+}
